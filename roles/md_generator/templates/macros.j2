@@ -21,3 +21,12 @@
 
 </details>
 {%- endmacro -%}
+
+{#- Table-cell list: inline when short, otherwise a collapsed <details> (must stay on one line). -#}
+{%- macro cell_list(items, summary, threshold=3) -%}
+{%- if items | length <= threshold -%}
+{{ items | join(', ') }}
+{%- else -%}
+<details><summary>{{ summary }}</summary>{{ items | join('<br>') }}</details>
+{%- endif -%}
+{%- endmacro -%}

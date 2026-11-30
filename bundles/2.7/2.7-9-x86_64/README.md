@@ -73,231 +73,232 @@ Generated from the bundle contents; do not edit by hand. Image IDs are config di
 ## RPM Packages (all images)
 
 Every RPM installed in any image of this bundle (`name version-release`). Search this table for a
-package named in a CVE to see which containers ship which version.
+package named in a CVE to see which containers ship which version. Long image lists are
+collapsed; click the summary to expand.
 
 | Package | Version-Release | Images |
 |---|---|---|
-| `acl` | `2.4.0-1.el9_8` | controller-rhel9, eda-controller-ui-rhel9, ee-supported-rhel9, gateway-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
+| `acl` | `2.4.0-1.el9_8` | <details><summary>11 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `alsa-lib` | `1.2.15.3-1.el9` | de-minimal-rhel9, de-supported-rhel9 |
-| `alternatives` | `1.24-2.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `alternatives` | `1.24-2.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `apr` | `1.7.0-12.el9_3` | controller-rhel9, ee-supported-rhel9 |
 | `apr-util` | `1.6.1-23.el9_8.1` | controller-rhel9, ee-supported-rhel9 |
 | `apr-util-bdb` | `1.6.1-23.el9_8.1` | controller-rhel9, ee-supported-rhel9 |
-| `attr` | `2.6.0-1.el9_8` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `audit-libs` | `3.1.5-8.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `attr` | `2.6.0-1.el9_8` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `audit-libs` | `3.1.5-8.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `avahi-libs` | `0.8-23.el9` | de-minimal-rhel9, de-supported-rhel9, pcp |
-| `basesystem` | `11-13.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `bash` | `5.1.8-9.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `basesystem` | `11-13.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `bash` | `5.1.8-9.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `bash-completion` | `2.11-5.el9` | ee-supported-rhel9 |
-| `bsdtar` | `3.5.3-11.el9_8` | eda-controller-ui-rhel9, hub-web-rhel9, postgresql-15, redis-6 |
+| `bsdtar` | `3.5.3-11.el9_8` | <details><summary>4 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>postgresql-15<br>redis-6</details> |
 | `bzip2` | `1.0.8-11.el9` | ee-minimal-rhel9, ee-supported-rhel9 |
-| `bzip2-libs` | `1.0.8-11.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `c-ares` | `1.19.1-2.el9_4` | controller-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9 |
-| `ca-certificates` | `2025.2.80_v9.0.305-91.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `bzip2-libs` | `1.0.8-11.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `c-ares` | `1.19.1-2.el9_4` | <details><summary>4 images</summary>controller-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9</details> |
+| `ca-certificates` | `2025.2.80_v9.0.305-91.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `cmake-filesystem` | `3.31.8-3.el9` | ee-minimal-rhel9, ee-supported-rhel9 |
 | `containers-common` | `5.8-1.el9` | hub-rhel9 |
 | `copy-jdk-configs` | `4.0-3.el9` | de-minimal-rhel9, de-supported-rhel9 |
 | `coreutils-single` | `8.32-41.el9_8` | eda-controller-ui-rhel9, hub-web-rhel9, mcp-server-rhel9 |
-| `coreutils-single` | `8.32-41.el9_8.1` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `cracklib` | `2.9.6-28.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `cracklib-dicts` | `2.9.6-28.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
+| `coreutils-single` | `8.32-41.el9_8.1` | <details><summary>17 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `cracklib` | `2.9.6-28.el9` | <details><summary>16 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `cracklib-dicts` | `2.9.6-28.el9` | <details><summary>16 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `crontabs` | `1.11-27.20190603git.el9_0` | controller-rhel9 |
 | `crun` | `1.27-1.el9_8` | controller-rhel9, hub-rhel9 |
-| `crypto-policies` | `20260224-1.gitea0f072.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `crypto-policies-scripts` | `20260224-1.gitea0f072.el9_8` | de-minimal-rhel9, de-supported-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `crypto-policies` | `20260224-1.gitea0f072.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `crypto-policies-scripts` | `20260224-1.gitea0f072.el9_8` | <details><summary>7 images</summary>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `cups-libs` | `2.3.3op2-39.el9_8` | de-minimal-rhel9, de-supported-rhel9 |
-| `curl-minimal` | `7.76.1-40.el9_8.5` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, redis-6 |
+| `curl-minimal` | `7.76.1-40.el9_8.5` | <details><summary>18 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>redis-6</details> |
 | `curl-minimal` | `7.76.1-40.el9_8.7` | pcp, postgresql-15 |
-| `cyrus-sasl-lib` | `2.1.27-22.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `dbus` | `1.12.20-8.el9` | controller-rhel9, eda-controller-ui-rhel9, ee-supported-rhel9, gateway-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
+| `cyrus-sasl-lib` | `2.1.27-22.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `dbus` | `1.12.20-8.el9` | <details><summary>11 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `dbus-broker` | `28-7.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `dbus-broker` | `28-9.el9_8` | controller-rhel9, ee-supported-rhel9, gateway-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `dbus-common` | `1.12.20-8.el9` | controller-rhel9, eda-controller-ui-rhel9, ee-supported-rhel9, gateway-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `dbus-libs` | `1.12.20-8.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `dejavu-sans-fonts` | `2.37-18.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `dbus-broker` | `28-9.el9_8` | <details><summary>9 images</summary>controller-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `dbus-common` | `1.12.20-8.el9` | <details><summary>11 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `dbus-libs` | `1.12.20-8.el9` | <details><summary>8 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `dejavu-sans-fonts` | `2.37-18.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `device-mapper` | `1.02.207-4.el9_8.1` | pcp |
 | `device-mapper-libs` | `1.02.207-4.el9_8.1` | pcp |
-| `diffutils` | `3.7-12.el9` | hub-rhel9, lightspeed-chatbot-rhel9, pcp, redis-6 |
-| `dmidecode` | `3.6-2.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `dnf` | `4.14.0-34.el9_8` | eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `dnf-data` | `4.14.0-34.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `elfutils-default-yama-scope` | `0.194-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `elfutils-libelf` | `0.194-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, pcp, postgresql-15, redis-6 |
-| `elfutils-libs` | `0.194-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `environment-modules` | `5.3.0-2.el9` | eda-controller-ui-rhel9, hub-web-rhel9, postgresql-15, redis-6 |
+| `diffutils` | `3.7-12.el9` | <details><summary>4 images</summary>hub-rhel9<br>lightspeed-chatbot-rhel9<br>pcp<br>redis-6</details> |
+| `dmidecode` | `3.6-2.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `dnf` | `4.14.0-34.el9_8` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `dnf-data` | `4.14.0-34.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `elfutils-default-yama-scope` | `0.194-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `elfutils-libelf` | `0.194-1.el9` | <details><summary>7 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `elfutils-libs` | `0.194-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `environment-modules` | `5.3.0-2.el9` | <details><summary>4 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>postgresql-15<br>redis-6</details> |
 | `expat` | `2.5.0-6.el9_8.1` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `expat` | `2.5.0-6.el9_8.3` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `expat` | `2.5.0-6.el9_8.3` | <details><summary>17 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `file` | `5.39-17.el9` | ee-supported-rhel9 |
-| `file-libs` | `5.39-17.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `filesystem` | `3.16-5.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `findutils` | `4.8.0-7.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `flexiblas` | `3.0.4-9.el9` | ee-supported-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, metrics-service-rhel9 |
-| `flexiblas-netlib` | `3.0.4-9.el9` | ee-supported-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, metrics-service-rhel9 |
-| `flexiblas-openblas-openmp` | `3.0.4-9.el9` | ee-supported-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, metrics-service-rhel9 |
+| `file-libs` | `5.39-17.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `filesystem` | `3.16-5.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `findutils` | `4.8.0-7.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `flexiblas` | `3.0.4-9.el9` | <details><summary>4 images</summary>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>metrics-service-rhel9</details> |
+| `flexiblas-netlib` | `3.0.4-9.el9` | <details><summary>4 images</summary>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>metrics-service-rhel9</details> |
+| `flexiblas-openblas-openmp` | `3.0.4-9.el9` | <details><summary>4 images</summary>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>metrics-service-rhel9</details> |
 | `fontconfig` | `2.14.0-2.el9_1` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `fonts-filesystem` | `2.0.5-7.el9.1` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `fonts-filesystem` | `2.0.5-7.el9.1` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `freetype` | `2.10.4-10.el9_5` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `gawk` | `5.1.0-6.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `gawk` | `5.1.0-6.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `gd` | `2.3.2-3.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `gdb-gdbserver` | `16.3-3.el9` | eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `gdbm-libs` | `1.23-1.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `gettext` | `0.21-8.el9` | eda-controller-ui-rhel9, hub-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `gettext-libs` | `0.21-8.el9` | eda-controller-ui-rhel9, hub-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `git-core` | `2.52.0-1.el9` | controller-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-rhel9, metrics-service-rhel9 |
+| `gdb-gdbserver` | `16.3-3.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `gdbm-libs` | `1.23-1.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `gettext` | `0.21-8.el9` | <details><summary>6 images</summary>eda-controller-ui-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `gettext-libs` | `0.21-8.el9` | <details><summary>6 images</summary>eda-controller-ui-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `git-core` | `2.52.0-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>metrics-service-rhel9</details> |
 | `git-lfs` | `3.7.1-4.el9_8.3` | controller-rhel9, ee-supported-rhel9 |
-| `glib2` | `2.68.4-19.el9_8.10` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `glib2` | `2.68.4-19.el9_8.10` | <details><summary>18 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `glib2` | `2.68.4-19.el9_8.9` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `glibc` | `2.34-275.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `glibc-common` | `2.34-275.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `glibc-langpack-en` | `2.34-275.el9_8` | controller-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, postgresql-15, redis-6 |
-| `glibc-locale-source` | `2.34-275.el9_8` | eda-controller-ui-rhel9, hub-web-rhel9, postgresql-15, redis-6 |
-| `glibc-minimal-langpack` | `2.34-275.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `gmp` | `6.2.0-13.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `gnupg2` | `2.3.3-5.el9_7` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `gnutls` | `3.8.10-8.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `gobject-introspection` | `1.68.0-11.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `gpg-pubkey` | `5a6340b3-6229229e` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `gpg-pubkey` | `fd431d51-4ae0493b` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `gpgme` | `1.15.1-6.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `glibc` | `2.34-275.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `glibc-common` | `2.34-275.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `glibc-langpack-en` | `2.34-275.el9_8` | <details><summary>14 images</summary>controller-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>postgresql-15<br>redis-6</details> |
+| `glibc-locale-source` | `2.34-275.el9_8` | <details><summary>4 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>postgresql-15<br>redis-6</details> |
+| `glibc-minimal-langpack` | `2.34-275.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `gmp` | `6.2.0-13.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `gnupg2` | `2.3.3-5.el9_7` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `gnutls` | `3.8.10-8.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `gobject-introspection` | `1.68.0-11.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `gpg-pubkey` | `5a6340b3-6229229e` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `gpg-pubkey` | `fd431d51-4ae0493b` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `gpgme` | `1.15.1-6.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `graphite2` | `1.3.14-9.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `grep` | `3.6-5.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `groff-base` | `1.22.4-10.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15, redis-6 |
+| `grep` | `3.6-5.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `groff-base` | `1.22.4-10.el9` | <details><summary>6 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15<br>redis-6</details> |
 | `gzip` | `1.12-1.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `gzip` | `1.12-2.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
+| `gzip` | `1.12-2.el9_8` | <details><summary>15 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `harfbuzz` | `2.7.4-10.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `hostname` | `3.23-6.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp |
-| `ima-evm-utils` | `1.6.2-2.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `iproute` | `6.17.0-2.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `hostname` | `3.23-6.el9` | <details><summary>4 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp</details> |
+| `ima-evm-utils` | `1.6.2-2.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `iproute` | `6.17.0-2.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `java-17-openjdk-headless` | `17.0.20.1.1-1.2.el9` | de-minimal-rhel9, de-supported-rhel9 |
 | `javapackages-filesystem` | `6.4.0-1.el9` | de-minimal-rhel9, de-supported-rhel9 |
 | `jbigkit-libs` | `2.1-23.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `jq` | `1.6-19.el9_8.2` | hub-rhel9, lightspeed-chatbot-rhel9 |
-| `json-c` | `0.14-11.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `json-glib` | `1.6.6-1.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `keyutils` | `1.6.3-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `keyutils-libs` | `1.6.3-1.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `kmod-libs` | `28-11.el9` | controller-rhel9, eda-controller-ui-rhel9, ee-supported-rhel9, gateway-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `krb5-libs` | `1.21.1-10.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `krb5-pkinit` | `1.21.1-10.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, ee-minimal-rhel9, ee-supported-rhel9 |
-| `krb5-workstation` | `1.21.1-10.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, ee-minimal-rhel9, ee-supported-rhel9 |
-| `langpacks-core-en` | `3.0-16.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `langpacks-core-font-en` | `3.0-16.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `langpacks-en` | `3.0-16.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `less` | `590-6.el9` | controller-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-rhel9, hub-web-rhel9, metrics-service-rhel9, postgresql-15, redis-6 |
-| `libacl` | `2.4.0-1.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `json-c` | `0.14-11.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `json-glib` | `1.6.6-1.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `keyutils` | `1.6.3-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `keyutils-libs` | `1.6.3-1.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `kmod-libs` | `28-11.el9` | <details><summary>11 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `krb5-libs` | `1.21.1-10.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `krb5-pkinit` | `1.21.1-10.el9_8` | <details><summary>5 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9</details> |
+| `krb5-workstation` | `1.21.1-10.el9_8` | <details><summary>5 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9</details> |
+| `langpacks-core-en` | `3.0-16.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `langpacks-core-font-en` | `3.0-16.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `langpacks-en` | `3.0-16.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `less` | `590-6.el9` | <details><summary>10 images</summary>controller-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>metrics-service-rhel9<br>postgresql-15<br>redis-6</details> |
+| `libacl` | `2.4.0-1.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libaio` | `0.3.111-13.el9` | ee-supported-rhel9 |
-| `libarchive` | `3.5.3-11.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libassuan` | `2.5.5-3.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `libarchive` | `3.5.3-11.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libassuan` | `2.5.5-3.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libatomic` | `11.5.0-14.el9` | gateway-proxy-rhel9 |
-| `libattr` | `2.6.0-1.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libblkid` | `2.37.4-25.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libbpf` | `1.5.0-3.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `libattr` | `2.6.0-1.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libblkid` | `2.37.4-25.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libbpf` | `1.5.0-3.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libbrotli` | `1.0.9-9.el9_7` | eda-controller-ui-rhel9, hub-web-rhel9, mcp-server-rhel9 |
-| `libcap` | `2.48-10.el9_8.1` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libcap-ng` | `0.8.2-7.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libcbor` | `0.7.0-5.el9` | controller-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-rhel9, metrics-service-rhel9 |
-| `libcom_err` | `1.46.5-8.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libcomps` | `0.1.18-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `libcurl-minimal` | `7.76.1-40.el9_8.5` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, redis-6 |
+| `libcap` | `2.48-10.el9_8.1` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libcap-ng` | `0.8.2-7.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libcbor` | `0.7.0-5.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>metrics-service-rhel9</details> |
+| `libcom_err` | `1.46.5-8.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libcomps` | `0.1.18-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libcurl-minimal` | `7.76.1-40.el9_8.5` | <details><summary>18 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>redis-6</details> |
 | `libcurl-minimal` | `7.76.1-40.el9_8.7` | pcp, postgresql-15 |
-| `libdb` | `5.3.28-57.el9_6` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `libdnf` | `0.69.0-18.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libdnf-plugin-subscription-manager` | `1.29.50-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `libeconf` | `0.4.1-7.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `libedit` | `3.1-39.20210216cvs.el9` | controller-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, metrics-service-rhel9 |
+| `libdb` | `5.3.28-57.el9_6` | <details><summary>16 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libdnf` | `0.69.0-18.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libdnf-plugin-subscription-manager` | `1.29.50-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libeconf` | `0.4.1-7.el9_8` | <details><summary>16 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libedit` | `3.1-39.20210216cvs.el9` | <details><summary>7 images</summary>controller-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>metrics-service-rhel9</details> |
 | `libestr` | `0.1.11-4.el9` | controller-rhel9 |
-| `libevent` | `2.1.12-8.el9_4` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
+| `libevent` | `2.1.12-8.el9_4` | <details><summary>17 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
 | `libevent` | `2.1.13-1.el9_8` | pcp, postgresql-15, redis-6 |
 | `libfastjson` | `0.99.9-5.el9` | controller-rhel9 |
-| `libfdisk` | `2.37.4-25.el9` | controller-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `libffi` | `3.4.2-8.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libfido2` | `1.13.0-2.el9` | controller-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-rhel9, metrics-service-rhel9 |
-| `libgcc` | `11.5.0-14.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libgcrypt` | `1.10.0-13.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libgfortran` | `11.5.0-14.el9` | ee-supported-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, metrics-service-rhel9 |
-| `libgomp` | `11.5.0-14.el9` | controller-rhel9, eda-controller-ui-rhel9, ee-supported-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `libgpg-error` | `1.42-5.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `libfdisk` | `2.37.4-25.el9` | <details><summary>14 images</summary>controller-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libffi` | `3.4.2-8.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libfido2` | `1.13.0-2.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>metrics-service-rhel9</details> |
+| `libgcc` | `11.5.0-14.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libgcrypt` | `1.10.0-13.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libgfortran` | `11.5.0-14.el9` | <details><summary>4 images</summary>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>metrics-service-rhel9</details> |
+| `libgomp` | `11.5.0-14.el9` | <details><summary>11 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libgpg-error` | `1.42-5.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libicu` | `67.1-10.el9_6` | postgresql-15 |
-| `libidn2` | `2.3.0-7.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libjpeg-turbo` | `2.0.90-7.el9` | eda-controller-ui-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9 |
-| `libkadm5` | `1.21.1-10.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, ee-minimal-rhel9, ee-supported-rhel9 |
-| `libksba` | `1.5.1-7.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libmnl` | `1.0.4-16.el9_4` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `libmodulemd` | `2.13.0-2.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libmount` | `2.37.4-25.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libnghttp2` | `1.43.0-6.el9_8.2` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libnsl2` | `2.0.0-1.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
+| `libidn2` | `2.3.0-7.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libjpeg-turbo` | `2.0.90-7.el9` | <details><summary>4 images</summary>eda-controller-ui-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9</details> |
+| `libkadm5` | `1.21.1-10.el9_8` | <details><summary>5 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9</details> |
+| `libksba` | `1.5.1-7.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libmnl` | `1.0.4-16.el9_4` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libmodulemd` | `2.13.0-2.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libmount` | `2.37.4-25.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libnghttp2` | `1.43.0-6.el9_8.2` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libnsl2` | `2.0.0-1.el9` | <details><summary>13 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
 | `libomp` | `21.1.8-2.el9` | lightspeed-chatbot-rhel9 |
-| `libpeas` | `1.30.0-4.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
-| `libpipeline` | `1.5.3-4.el9` | eda-controller-ui-rhel9, hub-web-rhel9, postgresql-15, redis-6 |
+| `libpeas` | `1.30.0-4.el9` | <details><summary>15 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
+| `libpipeline` | `1.5.3-4.el9` | <details><summary>4 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>postgresql-15<br>redis-6</details> |
 | `libpkgconf` | `1.7.3-10.el9` | ee-minimal-rhel9, ee-supported-rhel9, pcp |
 | `libpng` | `1.6.37-15.el9_8.2` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `libpq` | `13.23-3.el9_8` | de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, metrics-service-rhel9 |
-| `libpwquality` | `1.4.4-8.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `libquadmath` | `11.5.0-14.el9` | ee-supported-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, metrics-service-rhel9 |
-| `librepo` | `1.19.0-1.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libreport-filesystem` | `2.15.2-6.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `librhsm` | `0.0.3-9.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libseccomp` | `2.5.2-2.el9` | controller-rhel9, eda-controller-ui-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
+| `libpq` | `13.23-3.el9_8` | <details><summary>9 images</summary>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>metrics-service-rhel9</details> |
+| `libpwquality` | `1.4.4-8.el9` | <details><summary>16 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libquadmath` | `11.5.0-14.el9` | <details><summary>4 images</summary>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>metrics-service-rhel9</details> |
+| `librepo` | `1.19.0-1.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libreport-filesystem` | `2.15.2-6.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `librhsm` | `0.0.3-9.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libseccomp` | `2.5.2-2.el9` | <details><summary>12 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libsecret` | `0.20.4-4.el9` | hub-rhel9 |
-| `libselinux` | `3.6-3.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `libselinux` | `3.6-3.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libselinux-utils` | `3.6-3.el9` | redis-6 |
-| `libsemanage` | `3.6-5.el9_6` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libsepol` | `3.6-3.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `libsemanage` | `3.6-5.el9_6` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libsepol` | `3.6-3.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libserf` | `1.3.9-27.el9` | controller-rhel9, ee-supported-rhel9 |
-| `libsigsegv` | `2.13-4.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libsmartcols` | `2.37.4-25.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libsolv` | `0.7.24-6.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libss` | `1.46.5-8.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, ee-minimal-rhel9, ee-supported-rhel9 |
+| `libsigsegv` | `2.13-4.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libsmartcols` | `2.37.4-25.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libsolv` | `0.7.24-6.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libss` | `1.46.5-8.el9` | <details><summary>5 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9</details> |
 | `libssh` | `0.10.4-19.el9_8` | ee-supported-rhel9 |
 | `libssh-config` | `0.10.4-19.el9_8` | ee-supported-rhel9 |
-| `libstdc++` | `11.5.0-14.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libtasn1` | `4.16.0-10.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `libstdc++` | `11.5.0-14.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libtasn1` | `4.16.0-10.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libtiff` | `4.4.0-18.el9_8.1` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `libtirpc` | `1.3.3-9.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
-| `libtool-ltdl` | `2.4.6-46.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libunistring` | `0.9.10-15.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `libtirpc` | `1.3.3-9.el9` | <details><summary>13 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
+| `libtool-ltdl` | `2.4.6-46.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libunistring` | `0.9.10-15.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `liburing` | `2.12-1.el9` | ee-supported-rhel9 |
-| `libusbx` | `1.0.30-1.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
-| `libuser` | `0.63-17.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `libutempter` | `1.2.1-6.el9` | controller-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `libuuid` | `2.37.4-25.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `libusbx` | `1.0.30-1.el9_8` | <details><summary>15 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
+| `libuser` | `0.63-17.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libutempter` | `1.2.1-6.el9` | <details><summary>14 images</summary>controller-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libuuid` | `2.37.4-25.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libuv` | `1.42.0-2.el9_4` | pcp |
-| `libverto` | `0.3.2-3.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `libverto` | `0.3.2-3.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libwebp` | `1.2.0-8.el9_3` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `libX11` | `1.8.12-1.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `libX11-common` | `1.8.12-1.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `libXau` | `1.0.9-8.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `libxcb` | `1.13.1-9.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `libxcrypt` | `4.4.18-3.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libxml2` | `2.9.13-14.el9_8.4` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `libxcrypt` | `4.4.18-3.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libxml2` | `2.9.13-14.el9_8.4` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `libXpm` | `3.5.13-10.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `libxslt` | `1.1.34-14.el9_8.1` | controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, postgresql-15 |
-| `libyaml` | `0.2.5-7.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `libzstd` | `1.5.5-1.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `libxslt` | `1.1.34-14.el9_8.1` | <details><summary>8 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `libyaml` | `0.2.5-7.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `libzstd` | `1.5.5-1.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `lksctp-tools` | `1.0.19-3.el9_4` | de-minimal-rhel9, de-supported-rhel9 |
 | `llvm-filesystem` | `21.1.8-2.el9` | lightspeed-chatbot-rhel9 |
 | `llvm-libs` | `21.1.8-2.el9` | lightspeed-chatbot-rhel9 |
-| `logrotate` | `3.18.0-12.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, redis-6 |
+| `logrotate` | `3.18.0-12.el9` | <details><summary>4 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>redis-6</details> |
 | `lua` | `5.4.4-4.el9` | de-minimal-rhel9, de-supported-rhel9 |
-| `lua-libs` | `5.4.4-4.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `lua-libs` | `5.4.4-4.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `lua-posix` | `35.0-8.el9` | de-minimal-rhel9, de-supported-rhel9 |
-| `lz4-libs` | `1.9.3-5.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `man-db` | `2.9.3-9.el9` | eda-controller-ui-rhel9, hub-web-rhel9, postgresql-15, redis-6 |
-| `microdnf` | `3.9.1-3.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
-| `mpdecimal` | `2.5.1-3.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
-| `mpfr` | `4.1.0-10.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `ncurses` | `6.2-12.20210508.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `ncurses-base` | `6.2-12.20210508.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `ncurses-libs` | `6.2-12.20210508.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `nettle` | `3.10.1-1.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `lz4-libs` | `1.9.3-5.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `man-db` | `2.9.3-9.el9` | <details><summary>4 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>postgresql-15<br>redis-6</details> |
+| `microdnf` | `3.9.1-3.el9` | <details><summary>15 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
+| `mpdecimal` | `2.5.1-3.el9` | <details><summary>13 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
+| `mpfr` | `4.1.0-10.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `ncurses` | `6.2-12.20210508.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `ncurses-base` | `6.2-12.20210508.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `ncurses-libs` | `6.2-12.20210508.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `nettle` | `3.10.1-1.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `nginx` | `1.24.0-7.module+el9.8.0+24626+085354fc.4` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `nginx` | `1.24.0-7.module+el9.8.0+24846+e7eec568.5` | controller-rhel9, gateway-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9 |
+| `nginx` | `1.24.0-7.module+el9.8.0+24846+e7eec568.5` | <details><summary>5 images</summary>controller-rhel9<br>gateway-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9</details> |
 | `nginx-all-modules` | `1.24.0-7.module+el9.8.0+24626+085354fc.4` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `nginx-core` | `1.24.0-7.module+el9.8.0+24626+085354fc.4` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `nginx-core` | `1.24.0-7.module+el9.8.0+24846+e7eec568.5` | controller-rhel9, gateway-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9 |
+| `nginx-core` | `1.24.0-7.module+el9.8.0+24846+e7eec568.5` | <details><summary>5 images</summary>controller-rhel9<br>gateway-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9</details> |
 | `nginx-filesystem` | `1.24.0-7.module+el9.8.0+24626+085354fc.4` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `nginx-filesystem` | `1.24.0-7.module+el9.8.0+24846+e7eec568.5` | controller-rhel9, gateway-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9 |
+| `nginx-filesystem` | `1.24.0-7.module+el9.8.0+24846+e7eec568.5` | <details><summary>5 images</summary>controller-rhel9<br>gateway-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9</details> |
 | `nginx-mod-http-image-filter` | `1.24.0-7.module+el9.8.0+24626+085354fc.4` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `nginx-mod-http-perl` | `1.24.0-7.module+el9.8.0+24626+085354fc.4` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `nginx-mod-http-xslt-filter` | `1.24.0-7.module+el9.8.0+24626+085354fc.4` | eda-controller-ui-rhel9, hub-web-rhel9 |
@@ -308,7 +309,7 @@ package named in a CVE to see which containers ship which version.
 | `nodejs-libs` | `22.23.2-1.module+el9.8.0+24709+804d6b5b` | mcp-server-rhel9 |
 | `nodejs-nodemon` | `3.1.14-2.module+el9.8.0+24709+804d6b5b` | mcp-server-rhel9 |
 | `npm` | `10.9.8-1.22.23.2.1.module+el9.8.0+24709+804d6b5b` | mcp-server-rhel9 |
-| `npth` | `1.6-8.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `npth` | `1.6-8.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `nspr` | `4.39.0-5.el9_6` | de-minimal-rhel9, de-supported-rhel9 |
 | `nss` | `3.124.0-5.el9_6` | de-minimal-rhel9, de-supported-rhel9 |
 | `nss-softokn` | `3.124.0-5.el9_6` | de-minimal-rhel9, de-supported-rhel9 |
@@ -316,26 +317,26 @@ package named in a CVE to see which containers ship which version.
 | `nss-sysinit` | `3.124.0-5.el9_6` | de-minimal-rhel9, de-supported-rhel9 |
 | `nss-util` | `3.124.0-5.el9_6` | de-minimal-rhel9, de-supported-rhel9 |
 | `nss_wrapper` | `1.1.13-1.el9` | ee-minimal-rhel9, ee-supported-rhel9 |
-| `nss_wrapper-libs` | `1.1.13-1.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `nss_wrapper-libs` | `1.1.13-1.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `numactl-libs` | `2.0.19-3.el9` | ee-supported-rhel9 |
 | `oniguruma` | `6.9.6-1.el9.6` | hub-rhel9, lightspeed-chatbot-rhel9 |
-| `openblas` | `0.3.29-1.el9` | ee-supported-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, metrics-service-rhel9 |
-| `openblas-openmp` | `0.3.29-1.el9` | ee-supported-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, metrics-service-rhel9 |
-| `openldap` | `2.6.8-4.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `openblas` | `0.3.29-1.el9` | <details><summary>4 images</summary>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>metrics-service-rhel9</details> |
+| `openblas-openmp` | `0.3.29-1.el9` | <details><summary>4 images</summary>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>metrics-service-rhel9</details> |
+| `openldap` | `2.6.8-4.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `openshift-clients` | `4.19.0-202608271638.p2.ga2c805b.assembly.stream.el9` | ee-supported-rhel9 |
-| `openssh` | `9.9p1-9.el9_8` | controller-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-rhel9, metrics-service-rhel9 |
-| `openssh-clients` | `9.9p1-9.el9_8` | controller-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-rhel9, metrics-service-rhel9 |
+| `openssh` | `9.9p1-9.el9_8` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>metrics-service-rhel9</details> |
+| `openssh-clients` | `9.9p1-9.el9_8` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>metrics-service-rhel9</details> |
 | `openssl` | `3.5.5-6.el9_8` | eda-controller-ui-rhel9, hub-web-rhel9, mcp-server-rhel9 |
-| `openssl` | `3.5.8-1.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `openssl-fips-provider` | `3.0.7-11.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `openssl-fips-provider-so` | `3.0.7-11.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `openssl` | `3.5.8-1.el9_8` | <details><summary>13 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `openssl-fips-provider` | `3.0.7-11.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `openssl-fips-provider-so` | `3.0.7-11.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `openssl-libs` | `3.5.5-6.el9_8` | eda-controller-ui-rhel9, hub-web-rhel9, mcp-server-rhel9 |
-| `openssl-libs` | `3.5.8-1.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `p11-kit` | `0.26.4-1.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `p11-kit-trust` | `0.26.4-1.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `openssl-libs` | `3.5.8-1.el9_8` | <details><summary>17 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `p11-kit` | `0.26.4-1.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `p11-kit-trust` | `0.26.4-1.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `pam` | `1.5.1-28.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `pam` | `1.5.1-28.el9_8.1` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `passwd` | `0.80-12.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `pam` | `1.5.1-28.el9_8.1` | <details><summary>14 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `passwd` | `0.80-12.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `pcp` | `6.3.7-8.el9_8.4` | pcp |
 | `pcp-conf` | `6.3.7-8.el9_8.4` | pcp |
 | `pcp-doc` | `6.3.7-8.el9_8.4` | pcp |
@@ -345,88 +346,88 @@ package named in a CVE to see which containers ship which version.
 | `pcp-pmda-openmetrics` | `6.3.7-8.el9_8.4` | pcp |
 | `pcp-system-tools` | `6.3.7-8.el9_8.4` | pcp |
 | `pcp-zeroconf` | `6.3.7-8.el9_8.4` | pcp |
-| `pcre` | `8.44-4.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `pcre2` | `10.40-6.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `pcre2-syntax` | `10.40-6.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `pcre` | `8.44-4.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `pcre2` | `10.40-6.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `pcre2-syntax` | `10.40-6.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `perl-AutoLoader` | `5.74-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-AutoLoader` | `5.74-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
 | `perl-B` | `1.80-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-B` | `1.80-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
 | `perl-base` | `2.27-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-base` | `2.27-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-Carp` | `1.50-460.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-Carp` | `1.50-460.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-Class-Struct` | `0.66-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-Class-Struct` | `0.66-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-constant` | `1.33-461.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Data-Dumper` | `2.174-462.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Digest` | `1.19-4.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Digest-MD5` | `2.58-4.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Encode` | `3.08-462.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-constant` | `1.33-461.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Data-Dumper` | `2.174-462.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Digest` | `1.19-4.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Digest-MD5` | `2.58-4.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Encode` | `3.08-462.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-Errno` | `1.30-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-Errno` | `1.30-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-Exporter` | `5.74-461.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-Exporter` | `5.74-461.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-Fcntl` | `1.13-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-Fcntl` | `1.13-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
 | `perl-File-Basename` | `2.85-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-File-Basename` | `2.85-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-File-Path` | `2.18-4.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-File-Path` | `2.18-4.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-File-stat` | `1.09-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-File-stat` | `1.09-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-File-Temp` | `0.231.100-4.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-File-Temp` | `0.231.100-4.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-FileHandle` | `2.03-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-FileHandle` | `2.03-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-Getopt-Long` | `2.52-4.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-Getopt-Long` | `2.52-4.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-Getopt-Std` | `1.12-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-Getopt-Std` | `1.12-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-HTTP-Tiny` | `0.076-462.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-HTTP-Tiny` | `0.076-462.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-if` | `0.60.800-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-if` | `0.60.800-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
 | `perl-interpreter` | `5.32.1-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-interpreter` | `5.32.1-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
 | `perl-IO` | `1.43-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-IO` | `1.43-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-IO-Socket-IP` | `0.41-5.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-IO-Socket-SSL` | `2.073-2.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-IO-Socket-IP` | `0.41-5.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-IO-Socket-SSL` | `2.073-2.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-IPC-Open3` | `1.21-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-IPC-Open3` | `1.21-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-libnet` | `3.13-4.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-libnet` | `3.13-4.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-libs` | `5.32.1-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-libs` | `5.32.1-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-MIME-Base64` | `3.16-4.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Mozilla-CA` | `20200520-6.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-MIME-Base64` | `3.16-4.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Mozilla-CA` | `20200520-6.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-mro` | `1.23-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-mro` | `1.23-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
 | `perl-NDBM_File` | `1.15-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-NDBM_File` | `1.15-484.el9_8` | postgresql-15 |
-| `perl-Net-SSLeay` | `1.94-3.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-Net-SSLeay` | `1.94-3.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-overload` | `1.31-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-overload` | `1.31-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
 | `perl-overloading` | `0.02-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-overloading` | `0.02-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-parent` | `0.238-460.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-PathTools` | `3.78-461.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Pod-Escapes` | `1.07-460.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Pod-Perldoc` | `3.28.01-461.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Pod-Simple` | `3.42-4.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Pod-Usage` | `2.01-4.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-podlators` | `4.14-460.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-parent` | `0.238-460.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-PathTools` | `3.78-461.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Pod-Escapes` | `1.07-460.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Pod-Perldoc` | `3.28.01-461.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Pod-Simple` | `3.42-4.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Pod-Usage` | `2.01-4.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-podlators` | `4.14-460.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-POSIX` | `1.94-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-POSIX` | `1.94-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-Scalar-List-Utils` | `1.56-462.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-Scalar-List-Utils` | `1.56-462.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-SelectSaver` | `1.02-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-SelectSaver` | `1.02-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-Socket` | `2.031-4.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Storable` | `3.21-460.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-Socket` | `2.031-4.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Storable` | `3.21-460.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-subs` | `1.03-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-subs` | `1.03-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
 | `perl-Symbol` | `1.08-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-Symbol` | `1.08-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
-| `perl-Term-ANSIColor` | `5.01-461.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Term-Cap` | `1.17-460.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Text-ParseWords` | `3.30-460.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Text-Tabs+Wrap` | `2013.0523-460.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-Time-Local` | `1.300-7.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
-| `perl-URI` | `5.09-3.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15 |
+| `perl-Term-ANSIColor` | `5.01-461.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Term-Cap` | `1.17-460.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Text-ParseWords` | `3.30-460.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Text-Tabs+Wrap` | `2013.0523-460.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-Time-Local` | `1.300-7.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
+| `perl-URI` | `5.09-3.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15</details> |
 | `perl-vars` | `1.05-481.1.el9_6` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `perl-vars` | `1.05-484.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, postgresql-15 |
 | `pgaudit` | `1.7.0-1.module+el9.8.0+24095+a0df6700` | postgresql-15 |
@@ -436,7 +437,7 @@ package named in a CVE to see which containers ship which version.
 | `pkgconf-pkg-config` | `1.7.3-10.el9` | ee-minimal-rhel9, ee-supported-rhel9, pcp |
 | `podman-remote` | `5.8.2-6.el9_8` | controller-rhel9, ee-supported-rhel9, receptor-rhel9 |
 | `policycoreutils` | `3.6-5.el9` | redis-6 |
-| `popt` | `1.18-8.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `popt` | `1.18-8.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `postgresql` | `13.23-5.el9_8` | metrics-service-rhel9 |
 | `postgresql` | `15.18-1.module+el9.8.0+24358+32c5830e` | controller-rhel9, gateway-rhel9 |
 | `postgresql` | `15.19-1.module+el9.8.0+24800+a95bf172` | postgresql-15 |
@@ -446,117 +447,117 @@ package named in a CVE to see which containers ship which version.
 | `postgresql-private-libs` | `15.19-1.module+el9.8.0+24800+a95bf172` | postgresql-15 |
 | `postgresql-server` | `15.19-1.module+el9.8.0+24800+a95bf172` | postgresql-15 |
 | `postgresql-upgrade` | `15.19-1.module+el9.8.0+24800+a95bf172` | postgresql-15 |
-| `procps-ng` | `3.3.17-14.el9` | eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `procps-ng` | `3.3.17-14.el9` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `protobuf` | `3.14.0-17.el9_7` | lightspeed-chatbot-rhel9 |
-| `psmisc` | `23.4-3.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3` | `3.9.25-7.el9_8.3` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-chardet` | `4.0.0-5.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-cloud-what` | `1.29.50-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-dateutil` | `2.9.0.post0-1.el9_7` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-dbus` | `1.2.18-2.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-decorator` | `4.4.2-6.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-dnf` | `4.14.0-34.el9_8` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-dnf-plugins-core` | `4.3.0-26.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-gobject-base` | `3.40.1-6.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-gobject-base-noarch` | `3.40.1-6.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-gpg` | `1.15.1-6.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-hawkey` | `0.69.0-18.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-idna` | `2.10-8.el9_8` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-iniparse` | `0.4-45.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-inotify` | `0.9.6-25.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-libcomps` | `0.1.18-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-libdnf` | `0.69.0-18.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-librepo` | `1.19.0-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-libs` | `3.9.25-7.el9_8.3` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `psmisc` | `23.4-3.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3` | `3.9.25-7.el9_8.3` | <details><summary>8 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-chardet` | `4.0.0-5.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-cloud-what` | `1.29.50-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-dateutil` | `2.9.0.post0-1.el9_7` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-dbus` | `1.2.18-2.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-decorator` | `4.4.2-6.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-dnf` | `4.14.0-34.el9_8` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-dnf-plugins-core` | `4.3.0-26.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-gobject-base` | `3.40.1-6.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-gobject-base-noarch` | `3.40.1-6.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-gpg` | `1.15.1-6.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-hawkey` | `0.69.0-18.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-idna` | `2.10-8.el9_8` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-iniparse` | `0.4-45.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-inotify` | `0.9.6-25.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-libcomps` | `0.1.18-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-libdnf` | `0.69.0-18.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-librepo` | `1.19.0-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-libs` | `3.9.25-7.el9_8.3` | <details><summary>8 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `python3-libselinux` | `3.6-3.el9` | controller-rhel9 |
 | `python3-libsemanage` | `3.6-5.el9_6` | controller-rhel9 |
 | `python3-pcp` | `6.3.7-8.el9_8.4` | pcp |
 | `python3-pexpect` | `4.8.0-7.el9` | controller-rhel9 |
-| `python3-pip-wheel` | `21.3.1-2.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `python3-pip-wheel` | `21.3.1-2.el9_8` | <details><summary>8 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `python3-ptyprocess` | `0.6.0-12.el9` | controller-rhel9 |
-| `python3-pysocks` | `1.7.1-12.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `python3-pysocks` | `1.7.1-12.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `python3-pyyaml` | `5.4.1-6.el9` | controller-rhel9 |
-| `python3-requests` | `2.25.1-10.el9_6` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-rpm` | `4.16.1.3-40.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-setuptools` | `53.0.0-15.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-setuptools-wheel` | `53.0.0-15.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-six` | `1.15.0-9.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-subscription-manager-rhsm` | `1.29.50-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-systemd` | `234-19.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3-urllib3` | `1.26.5-8.el9_8` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `python3.12` | `3.12.14-1.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
-| `python3.12-cffi` | `1.16.0-2.el9` | de-minimal-rhel9, de-supported-rhel9, ee-minimal-rhel9, ee-supported-rhel9, lightspeed-chatbot-rhel9, mcp-tools-rhel9 |
+| `python3-requests` | `2.25.1-10.el9_6` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-rpm` | `4.16.1.3-40.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-setuptools` | `53.0.0-15.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-setuptools-wheel` | `53.0.0-15.el9` | <details><summary>8 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-six` | `1.15.0-9.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-subscription-manager-rhsm` | `1.29.50-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-systemd` | `234-19.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3-urllib3` | `1.26.5-8.el9_8` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `python3.12` | `3.12.14-1.el9_8` | <details><summary>13 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
+| `python3.12-cffi` | `1.16.0-2.el9` | <details><summary>6 images</summary>de-minimal-rhel9<br>de-supported-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>mcp-tools-rhel9</details> |
 | `python3.12-charset-normalizer` | `3.3.0-2.el9` | ee-minimal-rhel9, ee-supported-rhel9, lightspeed-chatbot-rhel9 |
-| `python3.12-cryptography` | `41.0.7-3.el9_7` | de-minimal-rhel9, de-supported-rhel9, ee-minimal-rhel9, ee-supported-rhel9 |
-| `python3.12-idna` | `3.4-2.el9` | ee-minimal-rhel9, ee-supported-rhel9, lightspeed-chatbot-rhel9, mcp-tools-rhel9 |
-| `python3.12-libs` | `3.12.14-1.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
+| `python3.12-cryptography` | `41.0.7-3.el9_7` | <details><summary>4 images</summary>de-minimal-rhel9<br>de-supported-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9</details> |
+| `python3.12-idna` | `3.4-2.el9` | <details><summary>4 images</summary>ee-minimal-rhel9<br>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>mcp-tools-rhel9</details> |
+| `python3.12-libs` | `3.12.14-1.el9_8` | <details><summary>13 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
 | `python3.12-numpy` | `1.24.4-3.el9` | ee-supported-rhel9, lightspeed-rhel9 |
-| `python3.12-pip` | `23.2.1-5.el9` | controller-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-tools-rhel9, receptor-rhel9 |
-| `python3.12-pip-wheel` | `23.2.1-5.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
-| `python3.12-ply` | `3.11-2.el9` | de-minimal-rhel9, de-supported-rhel9, ee-minimal-rhel9, ee-supported-rhel9, lightspeed-chatbot-rhel9, mcp-tools-rhel9 |
-| `python3.12-pycparser` | `2.20-2.el9` | de-minimal-rhel9, de-supported-rhel9, ee-minimal-rhel9, ee-supported-rhel9, lightspeed-chatbot-rhel9, mcp-tools-rhel9 |
-| `python3.12-pyyaml` | `6.0.1-2.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, ee-minimal-rhel9, ee-supported-rhel9, lightspeed-rhel9 |
+| `python3.12-pip` | `23.2.1-5.el9` | <details><summary>9 images</summary>controller-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-tools-rhel9<br>receptor-rhel9</details> |
+| `python3.12-pip-wheel` | `23.2.1-5.el9` | <details><summary>13 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
+| `python3.12-ply` | `3.11-2.el9` | <details><summary>6 images</summary>de-minimal-rhel9<br>de-supported-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>mcp-tools-rhel9</details> |
+| `python3.12-pycparser` | `2.20-2.el9` | <details><summary>6 images</summary>de-minimal-rhel9<br>de-supported-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>lightspeed-chatbot-rhel9<br>mcp-tools-rhel9</details> |
+| `python3.12-pyyaml` | `6.0.1-2.el9` | <details><summary>6 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>lightspeed-rhel9</details> |
 | `python3.12-setuptools` | `68.2.2-5.el9_6` | ee-minimal-rhel9, ee-supported-rhel9, lightspeed-chatbot-rhel9 |
 | `qemu-img` | `10.1.0-17.el9_8.5` | ee-supported-rhel9 |
-| `readline` | `8.1-4.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `redhat-logos-httpd` | `90.6-1.el9` | controller-rhel9, eda-controller-ui-rhel9, gateway-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9 |
-| `redhat-release` | `9.8-1.0.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `readline` | `8.1-4.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `redhat-logos-httpd` | `90.6-1.el9` | <details><summary>7 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>gateway-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9</details> |
+| `redhat-release` | `9.8-1.0.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `redis` | `6.2.24-1.el9_8` | controller-rhel9, redis-6 |
-| `rootfiles` | `8.1-35.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `rpm` | `4.16.1.3-40.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `rpm-build-libs` | `4.16.1.3-40.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `rpm-libs` | `4.16.1.3-40.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `rpm-sign-libs` | `4.16.1.3-40.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `rootfiles` | `8.1-35.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `rpm` | `4.16.1.3-40.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `rpm-build-libs` | `4.16.1.3-40.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `rpm-libs` | `4.16.1.3-40.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `rpm-sign-libs` | `4.16.1.3-40.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `rsync` | `3.2.5-7.el9_8.2` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `rsync` | `3.2.7-1.el9_8` | controller-rhel9, ee-supported-rhel9, postgresql-15, redis-6 |
+| `rsync` | `3.2.7-1.el9_8` | <details><summary>4 images</summary>controller-rhel9<br>ee-supported-rhel9<br>postgresql-15<br>redis-6</details> |
 | `rsyslog` | `8.2510.0-2.el9_8.1` | controller-rhel9 |
-| `scl-utils` | `2.0.3-4.el9` | eda-controller-ui-rhel9, hub-web-rhel9, postgresql-15, redis-6 |
-| `sed` | `4.8-10.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `setup` | `2.13.7-10.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `shadow-utils` | `4.9-16.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `shadow-utils-subid` | `4.9-16.el9` | controller-rhel9, ee-supported-rhel9, hub-rhel9, receptor-rhel9 |
+| `scl-utils` | `2.0.3-4.el9` | <details><summary>4 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>postgresql-15<br>redis-6</details> |
+| `sed` | `4.8-10.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `setup` | `2.13.7-10.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `shadow-utils` | `4.9-16.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `shadow-utils-subid` | `4.9-16.el9` | <details><summary>4 images</summary>controller-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>receptor-rhel9</details> |
 | `skopeo` | `1.22.2-7.el9_8` | hub-rhel9 |
 | `sos` | `4.11.2-4.el9_8` | controller-rhel9 |
-| `sqlite-libs` | `3.34.1-11.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
-| `sshpass` | `1.09-4.el9` | controller-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-rhel9 |
-| `subscription-manager` | `1.29.50-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `subscription-manager-rhsm-certificates` | `20220623-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `sqlite-libs` | `3.34.1-11.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `sshpass` | `1.09-4.el9` | <details><summary>4 images</summary>controller-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-rhel9</details> |
+| `subscription-manager` | `1.29.50-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `subscription-manager-rhsm-certificates` | `20220623-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `subversion` | `1.14.1-7.el9` | controller-rhel9, ee-supported-rhel9 |
 | `subversion-libs` | `1.14.1-7.el9` | controller-rhel9, ee-supported-rhel9 |
-| `systemd` | `252-67.el9_8.4` | controller-rhel9, eda-controller-ui-rhel9, gateway-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9 |
-| `systemd` | `252-67.el9_8.6` | ee-supported-rhel9, pcp, postgresql-15, redis-6 |
-| `systemd-libs` | `252-67.el9_8.4` | controller-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9 |
-| `systemd-libs` | `252-67.el9_8.6` | de-minimal-rhel9, de-supported-rhel9, ee-supported-rhel9, pcp, postgresql-15, redis-6 |
-| `systemd-pam` | `252-67.el9_8.4` | controller-rhel9, eda-controller-ui-rhel9, gateway-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9 |
-| `systemd-pam` | `252-67.el9_8.6` | ee-supported-rhel9, pcp, postgresql-15, redis-6 |
-| `systemd-rpm-macros` | `252-67.el9_8.4` | controller-rhel9, eda-controller-ui-rhel9, gateway-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9 |
-| `systemd-rpm-macros` | `252-67.el9_8.6` | ee-supported-rhel9, pcp, postgresql-15, redis-6 |
+| `systemd` | `252-67.el9_8.4` | <details><summary>7 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>gateway-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9</details> |
+| `systemd` | `252-67.el9_8.6` | <details><summary>4 images</summary>ee-supported-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `systemd-libs` | `252-67.el9_8.4` | <details><summary>14 images</summary>controller-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9</details> |
+| `systemd-libs` | `252-67.el9_8.6` | <details><summary>6 images</summary>de-minimal-rhel9<br>de-supported-rhel9<br>ee-supported-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `systemd-pam` | `252-67.el9_8.4` | <details><summary>7 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>gateway-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9</details> |
+| `systemd-pam` | `252-67.el9_8.6` | <details><summary>4 images</summary>ee-supported-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `systemd-rpm-macros` | `252-67.el9_8.4` | <details><summary>7 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>gateway-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9</details> |
+| `systemd-rpm-macros` | `252-67.el9_8.6` | <details><summary>4 images</summary>ee-supported-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `tar` | `1.34-11.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
-| `tar` | `1.34-13.el9_8` | ee-minimal-rhel9, ee-supported-rhel9, hub-rhel9, lightspeed-chatbot-rhel9, mcp-server-rhel9, pcp, postgresql-15, redis-6 |
-| `tcl` | `8.6.10-7.el9` | eda-controller-ui-rhel9, hub-web-rhel9, postgresql-15, redis-6 |
-| `tpm2-tss` | `3.2.3-1.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `tzdata` | `2026c-1.el9_8` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `tar` | `1.34-13.el9_8` | <details><summary>8 images</summary>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-rhel9<br>lightspeed-chatbot-rhel9<br>mcp-server-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `tcl` | `8.6.10-7.el9` | <details><summary>4 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>postgresql-15<br>redis-6</details> |
+| `tpm2-tss` | `3.2.3-1.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `tzdata` | `2026c-1.el9_8` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `tzdata-java` | `2026c-1.el9_8` | de-minimal-rhel9, de-supported-rhel9 |
-| `unzip` | `6.0-60.el9` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, postgresql-15, redis-6 |
-| `usermode` | `1.114-7.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
+| `unzip` | `6.0-60.el9` | <details><summary>6 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>postgresql-15<br>redis-6</details> |
+| `usermode` | `1.114-7.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `utf8proc` | `2.6.1-4.el9` | controller-rhel9, ee-supported-rhel9 |
-| `util-linux` | `2.37.4-25.el9` | controller-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
-| `util-linux-core` | `2.37.4-25.el9` | controller-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-rhel9, mcp-server-rhel9, metrics-service-rhel9, pcp, postgresql-15, redis-6 |
+| `util-linux` | `2.37.4-25.el9` | <details><summary>14 images</summary>controller-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `util-linux-core` | `2.37.4-25.el9` | <details><summary>14 images</summary>controller-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>metrics-service-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `uuid` | `1.6.2-55.el9` | postgresql-15 |
 | `vim-filesystem` | `8.2.2637-26.el9_8.13` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `vim-filesystem` | `8.2.2637-26.el9_8.21` | postgresql-15, redis-6 |
 | `vim-minimal` | `8.2.2637-26.el9_8.13` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `vim-minimal` | `8.2.2637-26.el9_8.21` | pcp, postgresql-15, redis-6 |
-| `virt-what` | `1.27-2.el9` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `which` | `2.21-30.el9_6` | controller-rhel9, eda-controller-ui-rhel9, hub-web-rhel9, mcp-server-rhel9, pcp, postgresql-15, redis-6 |
+| `virt-what` | `1.27-2.el9` | <details><summary>6 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `which` | `2.21-30.el9_6` | <details><summary>7 images</summary>controller-rhel9<br>eda-controller-ui-rhel9<br>hub-web-rhel9<br>mcp-server-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `xml-common` | `0.6.3-58.el9` | eda-controller-ui-rhel9, hub-web-rhel9 |
 | `xmlsec1` | `1.2.29-13.el9` | controller-rhel9, gateway-rhel9 |
 | `xmlsec1-openssl` | `1.2.29-13.el9` | controller-rhel9, gateway-rhel9 |
-| `xz` | `5.2.5-8.el9_0` | eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `xz-libs` | `5.2.5-8.el9_0` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `xz` | `5.2.5-8.el9_0` | <details><summary>7 images</summary>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `xz-libs` | `5.2.5-8.el9_0` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `yajl` | `2.1.0-25.el9` | controller-rhel9, hub-rhel9 |
-| `yum` | `4.14.0-34.el9_8` | eda-controller-ui-rhel9, hub-web-rhel9, pcp, postgresql-15, redis-6 |
-| `zlib` | `1.2.11-40.el9` | controller-rhel9, de-minimal-rhel9, de-supported-rhel9, eda-controller-rhel9, eda-controller-ui-rhel9, ee-minimal-rhel9, ee-supported-rhel9, gateway-proxy-rhel9, gateway-rhel9, hub-rhel9, hub-web-rhel9, lightspeed-chatbot-rhel9, lightspeed-rhel9, mcp-server-rhel9, mcp-tools-rhel9, metrics-service-rhel9, receptor-rhel9, pcp, postgresql-15, redis-6 |
+| `yum` | `4.14.0-34.el9_8` | <details><summary>5 images</summary>eda-controller-ui-rhel9<br>hub-web-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
+| `zlib` | `1.2.11-40.el9` | <details><summary>All 20 images</summary>controller-rhel9<br>de-minimal-rhel9<br>de-supported-rhel9<br>eda-controller-rhel9<br>eda-controller-ui-rhel9<br>ee-minimal-rhel9<br>ee-supported-rhel9<br>gateway-proxy-rhel9<br>gateway-rhel9<br>hub-rhel9<br>hub-web-rhel9<br>lightspeed-chatbot-rhel9<br>lightspeed-rhel9<br>mcp-server-rhel9<br>mcp-tools-rhel9<br>metrics-service-rhel9<br>receptor-rhel9<br>pcp<br>postgresql-15<br>redis-6</details> |
 | `zstd` | `1.5.5-1.el9` | ee-minimal-rhel9, ee-supported-rhel9 |
 
 ## Python Packages (all images)
@@ -578,14 +579,14 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `aiofiles` | `24.1.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `aiofiles` | `25.1.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12) |
 | `aiohappyeyeballs` | `2.6.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12) |
-| `aiohappyeyeballs` | `2.7.1` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
-| `aiohttp` | `3.14.3` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `aiohappyeyeballs` | `2.7.1` | <details><summary>5 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
+| `aiohttp` | `3.14.3` | <details><summary>8 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `aiohttp-retry` | `2.9.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
 | `aioitertools` | `0.11.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `aioitertools` | `0.13.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
 | `aiokafka` | `0.10.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `aiokafka` | `0.14.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
-| `aiosignal` | `1.4.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `aiosignal` | `1.4.0` | <details><summary>8 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `aiosqlite` | `0.22.1` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `annotated-doc` | `0.0.4` | lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
 | `annotated-types` | `0.7.0` | ee-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
@@ -597,7 +598,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `ansible-chatbot-stack` | `0.1.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `ansible-compat` | `26.3.0` | hub-rhel9:/usr (python3.12) |
 | `ansible-compat` | `26.8.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
-| `ansible-core` | `2.16.19` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), eda-controller-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `ansible-core` | `2.16.19` | <details><summary>7 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `ansible-lint` | `25.5.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `ansible-lint` | `26.4.0` | hub-rhel9:/usr (python3.12) |
 | `ansible-mcp-tools` | `0.1.0` | mcp-tools-rhel9:/usr/local (python3.12) |
@@ -605,7 +606,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `ansible-rulebook` | `1.3.0.dev1` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
 | `ansible-runner` | `2.4.1` | eda-controller-rhel9:/usr (python3.12) |
 | `ansible-runner` | `2.4.2` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
-| `ansible-runner` | `2.4.3` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), receptor-rhel9:/usr (python3.12) |
+| `ansible-runner` | `2.4.3` | <details><summary>4 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>receptor-rhel9:/usr (python3.12)</details> |
 | `ansible-sign` | `0.1.6` | ee-supported-rhel9:/usr/local (python3.12) |
 | `anyio` | `4.13.0` | de-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
 | `anyio` | `4.4.0` | ee-supported-rhel9:/usr/local (python3.12) |
@@ -628,7 +629,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `attrs` | `22.2.0` | hub-rhel9:/usr (python3.12) |
 | `attrs` | `23.1.0` | eda-controller-rhel9:/usr (python3.12) |
 | `attrs` | `25.4.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), metrics-service-rhel9:/usr (python3.12) |
-| `attrs` | `26.1.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
+| `attrs` | `26.1.0` | <details><summary>8 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)</details> |
 | `authlib` | `1.7.2` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `autobahn` | `24.4.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12) |
 | `autobahn` | `26.7.1` | lightspeed-rhel9:/var/www/venv (python3.12) |
@@ -742,14 +743,14 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `cbor2` | `5.9.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `certifi` | `2026.2.25` | mcp-tools-rhel9:/usr/local (python3.12) |
 | `certifi` | `2026.7.22` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
-| `certifi` | `2038.12.31` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), gateway-rhel9:/usr (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
-| `cffi` | `1.16.0` | de-minimal-rhel9:/usr (python3.12), de-supported-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr (python3.12), ee-supported-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr (python3.12), mcp-tools-rhel9:/usr (python3.12) |
-| `cffi` | `2.0.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12) |
-| `cffi` | `2.1.1` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
+| `certifi` | `2038.12.31` | <details><summary>10 environments in 9 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>gateway-rhel9:/usr (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
+| `cffi` | `1.16.0` | <details><summary>6 images</summary>de-minimal-rhel9:/usr (python3.12)<br>de-supported-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr (python3.12)<br>mcp-tools-rhel9:/usr (python3.12)</details> |
+| `cffi` | `2.0.0` | <details><summary>6 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
+| `cffi` | `2.1.1` | <details><summary>4 images</summary>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)</details> |
 | `channels` | `4.3.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `channels` | `4.3.2` | eda-controller-rhel9:/usr (python3.12) |
 | `channels-redis` | `4.3.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
-| `chardet` | `4.0.0` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `chardet` | `4.0.0` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `chardet` | `5.2.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `charset-normalizer` | `3.1.0` | eda-controller-rhel9:/usr (python3.12) |
 | `charset-normalizer` | `3.3.0` | ee-minimal-rhel9:/usr (python3.12), ee-supported-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr (python3.12) |
@@ -766,7 +767,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `click` | `8.5.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `constantly` | `23.10.4` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
 | `croniter` | `6.0.0` | metrics-service-rhel9:/usr (python3.12) |
-| `cryptography` | `41.0.7` | de-minimal-rhel9:/usr (python3.12), de-supported-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr (python3.12), ee-supported-rhel9:/usr (python3.12) |
+| `cryptography` | `41.0.7` | <details><summary>4 images</summary>de-minimal-rhel9:/usr (python3.12)<br>de-supported-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr (python3.12)</details> |
 | `cryptography` | `46.0.7` | eda-controller-rhel9:/usr (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12) |
 | `cryptography` | `47.0.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `cryptography` | `48.0.0` | gateway-rhel9:/opt/aap-gateway/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
@@ -775,9 +776,9 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `cython` | `3.3.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `daphne` | `4.2.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12) |
 | `daphne` | `4.2.3` | lightspeed-rhel9:/var/www/venv (python3.12) |
-| `dbus-python` | `1.2.18` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
-| `decorator` | `4.4.2` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
-| `decorator` | `5.3.1` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `dbus-python` | `1.2.18` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
+| `decorator` | `4.4.2` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
+| `decorator` | `5.3.1` | <details><summary>5 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `defusedxml` | `0.7.1` | gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
 | `deprecated` | `1.2.14` | ee-supported-rhel9:/usr/local (python3.12) |
 | `deprecated` | `1.2.18` | eda-controller-rhel9:/usr (python3.12) |
@@ -786,17 +787,17 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `dispatcherd` | `2026.3.25` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `dispatcherd` | `2026.5.27` | eda-controller-rhel9:/usr (python3.12) |
 | `distlib` | `0.4.0` | ee-supported-rhel9:/usr/local (python3.12) |
-| `distro` | `1.9.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12) |
-| `django` | `5.2.17` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `distro` | `1.9.0` | <details><summary>6 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
+| `django` | `5.2.17` | <details><summary>4 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `django` | `5.2.9` | eda-controller-rhel9:/usr (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
 | `django-allow-cidr` | `0.8.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `django-ansible-base` | `2.7.0` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
-| `django-ansible-base` | `2.7.20260921` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `django-ansible-base` | `2.7.20260921` | <details><summary>5 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `django-auth-ldap` | `4.0.0` | hub-rhel9:/usr (python3.12) |
 | `django-auth-ldap` | `5.3.0` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
 | `django-automated-logging` | `6.2.2` | hub-rhel9:/usr (python3.12) |
 | `django-cors-headers` | `4.9.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
-| `django-crum` | `0.7.9` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `django-crum` | `0.7.9` | <details><summary>6 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `django-csp` | `3.8` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `django-deprecate-fields` | `0.1.2` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `django-dynamic-preferences` | `1.16.0` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
@@ -824,7 +825,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `django-storages` | `1.14.6` | hub-rhel9:/usr (python3.12) |
 | `django-test-migrations` | `1.5.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `djangorestframework` | `3.15.1` | eda-controller-rhel9:/usr (python3.12) |
-| `djangorestframework` | `3.15.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `djangorestframework` | `3.15.2` | <details><summary>5 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `djangorestframework-queryfields` | `1.1.0` | hub-rhel9:/usr (python3.12) |
 | `djangorestframework-yaml` | `2.0.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `dnspython` | `2.6.1` | ee-supported-rhel9:/usr/local (python3.12) |
@@ -835,9 +836,9 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `dpath` | `2.2.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `drf-access-policy` | `1.5.0` | hub-rhel9:/usr (python3.12) |
 | `drf-nested-routers` | `0.95.0` | hub-rhel9:/usr (python3.12) |
-| `drf-spectacular` | `0.29.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `drf-spectacular` | `0.29.0` | <details><summary>6 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `drools-jpy` | `0.4.1` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
-| `dumb-init` | `1.2.5.post1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), eda-controller-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12), receptor-rhel9:/usr (python3.12) |
+| `dumb-init` | `1.2.5.post1` | <details><summary>10 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>metrics-service-rhel9:/usr (python3.12)<br>receptor-rhel9:/usr (python3.12)</details> |
 | `durationpy` | `0.10` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12) |
 | `dynaconf` | `3.2.12` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), metrics-service-rhel9:/usr (python3.12) |
 | `dynaconf` | `3.2.13` | eda-controller-rhel9:/usr (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12) |
@@ -859,7 +860,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `filelock` | `3.29.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `fire` | `0.7.1` | lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
 | `flake8` | `6.1.0` | hub-rhel9:/usr (python3.12) |
-| `frozenlist` | `1.8.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `frozenlist` | `1.8.0` | <details><summary>8 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `fsspec` | `2026.4.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `galaxy-importer` | `0.4.38` | hub-rhel9:/usr (python3.12) |
 | `galaxy-ng` | `4.12.2` | hub-rhel9:/usr (python3.12) |
@@ -881,7 +882,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `googleapis-common-protos` | `1.70.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `googleapis-common-protos` | `1.74.0` | hub-rhel9:/usr (python3.12) |
 | `googleapis-common-protos` | `1.75.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
-| `gpg` | `1.15.1` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `gpg` | `1.15.1` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `greenlet` | `3.5.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `grpcio` | `1.68.1` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
 | `grpcio` | `1.75.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
@@ -891,12 +892,12 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `gunicorn` | `22.0.0` | eda-controller-rhel9:/usr (python3.12) |
 | `gunicorn` | `25.1.0` | hub-rhel9:/usr (python3.12), metrics-service-rhel9:/usr (python3.12) |
 | `gunicorn` | `25.3.0` | mcp-tools-rhel9:/usr/local (python3.12) |
-| `h11` | `0.16.0` | de-supported-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
+| `h11` | `0.16.0` | <details><summary>4 images</summary>de-supported-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)</details> |
 | `h2` | `4.1.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `hf-xet` | `1.5.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `hiredis` | `3.2.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `hpack` | `4.0.0` | ee-supported-rhel9:/usr/local (python3.12) |
-| `httpcore` | `1.0.9` | de-supported-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
+| `httpcore` | `1.0.9` | <details><summary>4 images</summary>de-supported-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)</details> |
 | `httplib2` | `0.32.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `httpx` | `0.27.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `httpx` | `0.28.1` | de-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
@@ -906,12 +907,12 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `humanfriendly` | `10.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `hyperframe` | `6.0.1` | ee-supported-rhel9:/usr/local (python3.12) |
 | `hyperlink` | `21.0.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
-| `idna` | `2.10` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `idna` | `2.10` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `idna` | `3.10` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), gateway-rhel9:/usr (python3.12) |
 | `idna` | `3.11` | hub-rhel9:/usr (python3.12), metrics-service-rhel9:/usr (python3.12) |
 | `idna` | `3.18` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
 | `idna` | `3.19` | lightspeed-rhel9:/var/www/venv (python3.12) |
-| `idna` | `3.4` | eda-controller-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr (python3.12), ee-supported-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr (python3.12), mcp-tools-rhel9:/usr (python3.12) |
+| `idna` | `3.4` | <details><summary>5 images</summary>eda-controller-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr (python3.12)<br>mcp-tools-rhel9:/usr (python3.12)</details> |
 | `importlib-metadata` | `7.1.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `importlib-metadata` | `8.5.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `importlib-metadata` | `8.7.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
@@ -919,13 +920,13 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `importlib-metadata` | `9.0.1` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `incremental` | `24.11.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `incremental` | `24.7.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12) |
-| `inflection` | `0.5.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
-| `iniparse` | `0.4` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `inflection` | `0.5.1` | <details><summary>6 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
+| `iniparse` | `0.4` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `insights-analytics-collector` | `0.3.2` | eda-controller-rhel9:/usr (python3.12), hub-rhel9:/usr (python3.12) |
 | `ipython` | `8.10.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `irc` | `20.5.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `iso8601` | `0.1.14` | ee-supported-rhel9:/usr/local (python3.12) |
-| `isodate` | `0.7.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), eda-controller-rhel9:/usr (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12) |
+| `isodate` | `0.7.2` | <details><summary>7 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)</details> |
 | `janus` | `1.2.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
 | `jaraco-collections` | `5.2.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `jaraco-context` | `6.0.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
@@ -935,10 +936,10 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `jaraco-text` | `4.0.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `jedi` | `0.20.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `jinja2` | `3.1.3` | eda-controller-rhel9:/usr (python3.12) |
-| `jinja2` | `3.1.6` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `jinja2` | `3.1.6` | <details><summary>8 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `jiter` | `0.14.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `jmespath` | `1.0.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
-| `jmespath` | `1.1.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `jmespath` | `1.1.0` | <details><summary>5 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `joblib` | `1.5.3` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `joserfc` | `1.7.4` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `jpy` | `2.1.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
@@ -953,9 +954,9 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `jsonschema` | `4.17.3` | eda-controller-rhel9:/usr (python3.12) |
 | `jsonschema` | `4.23.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `jsonschema` | `4.24.1` | lightspeed-rhel9:/var/www/venv (python3.12) |
-| `jsonschema` | `4.25.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), mcp-tools-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `jsonschema` | `4.25.1` | <details><summary>8 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `jsonschema-specifications` | `2023.12.1` | ee-supported-rhel9:/usr/local (python3.12) |
-| `jsonschema-specifications` | `2025.9.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), mcp-tools-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `jsonschema-specifications` | `2025.9.1` | <details><summary>9 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `jwcrypto` | `1.5.8` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
 | `jwcrypto` | `1.5.9` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `jxmlease` | `1.0.3` | ee-supported-rhel9:/usr/local (python3.12) |
@@ -969,14 +970,14 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `kubernetes` | `36.0.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `launchdarkly-server-sdk` | `8.3.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `ldap-filter` | `1.0.1` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
-| `libcomps` | `0.1.18` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `libcomps` | `0.1.18` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `lightspeed-stack` | `0.4.2` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `lightspeed-stack-providers` | `0.4.3` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `litellm` | `1.84.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `llama-stack` | `0.4.3` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `llama-stack-api` | `0.4.4` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `llama-stack-client` | `0.4.3` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
-| `lockfile` | `0.12.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), eda-controller-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), receptor-rhel9:/usr (python3.12) |
+| `lockfile` | `0.12.2` | <details><summary>7 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>receptor-rhel9:/usr (python3.12)</details> |
 | `lxml` | `5.3.0` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
 | `lxml` | `6.1.1` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `lxml` | `6.1.3` | hub-rhel9:/usr (python3.12) |
@@ -985,12 +986,12 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `markdown-it-py` | `4.0.0` | mcp-tools-rhel9:/usr/local (python3.12) |
 | `markdown-it-py` | `4.2.0` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `markupsafe` | `2.1.3` | eda-controller-rhel9:/usr (python3.12) |
-| `markupsafe` | `3.0.3` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `markupsafe` | `3.0.3` | <details><summary>8 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `marshmallow` | `3.26.2` | hub-rhel9:/usr (python3.12) |
 | `matplotlib-inline` | `0.2.2` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `mccabe` | `0.7.0` | hub-rhel9:/usr (python3.12) |
 | `mcp` | `1.29.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
-| `mdurl` | `0.1.2` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
+| `mdurl` | `0.1.2` | <details><summary>4 images</summary>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)</details> |
 | `metrics-service` | `1.0.0` | metrics-service-rhel9:/usr (python3.12) |
 | `metrics-utility` | `0.7.3` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), metrics-service-rhel9:/usr (python3.12) |
 | `microsoft-kiota-abstractions` | `1.3.3` | ee-supported-rhel9:/usr/local (python3.12) |
@@ -1018,7 +1019,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `msrestazure` | `0.6.4` | ee-supported-rhel9:/usr/local (python3.12) |
 | `msrestazure` | `0.6.4.post1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12) |
 | `multidict` | `6.7.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
-| `multidict` | `6.7.1` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `multidict` | `6.7.1` | <details><summary>5 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `multidict` | `6.8.0` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `munch` | `2.5.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `mypy-extensions` | `1.1.0` | hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
@@ -1038,7 +1039,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `numpy` | `2.4.6` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `oauth2client` | `4.1.3` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `oauthlib` | `3.2.2` | eda-controller-rhel9:/usr (python3.12) |
-| `oauthlib` | `3.3.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `oauthlib` | `3.3.1` | <details><summary>7 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `odfpy` | `1.4.1` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `opa-python-client` | `2.0.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `openai` | `2.24.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
@@ -1076,7 +1077,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `packaging` | `25.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12) |
 | `packaging` | `26.0` | mcp-tools-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12) |
 | `packaging` | `26.2` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12) |
-| `packaging` | `26.3` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), receptor-rhel9:/usr (python3.12) |
+| `packaging` | `26.3` | <details><summary>4 images</summary>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>receptor-rhel9:/usr (python3.12)</details> |
 | `pandas` | `2.3.2` | ee-supported-rhel9:/usr/local (python3.12) |
 | `pandas` | `3.0.1` | metrics-service-rhel9:/usr (python3.12) |
 | `pandas` | `3.0.3` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12) |
@@ -1091,10 +1092,10 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `pendulum` | `3.0.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `persisting-theory` | `1.0` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
 | `pexpect` | `4.8.0` | controller-rhel9:/usr (python3.9) |
-| `pexpect` | `4.9.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), eda-controller-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), receptor-rhel9:/usr (python3.12) |
+| `pexpect` | `4.9.0` | <details><summary>8 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>receptor-rhel9:/usr (python3.12)</details> |
 | `pickleshare` | `0.7.5` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `pillow` | `12.3.0` | hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12) |
-| `pip` | `23.2.1` | controller-rhel9:/usr (python3.12), eda-controller-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr (python3.12), ee-supported-rhel9:/usr (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr (python3.12), lightspeed-rhel9:/usr (python3.12), mcp-tools-rhel9:/usr (python3.12), receptor-rhel9:/usr (python3.12) |
+| `pip` | `23.2.1` | <details><summary>9 images</summary>controller-rhel9:/usr (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/usr (python3.12)<br>mcp-tools-rhel9:/usr (python3.12)<br>receptor-rhel9:/usr (python3.12)</details> |
 | `pip` | `25.3` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `pip` | `26.0.1` | metrics-service-rhel9:/usr (python3.12) |
 | `pip` | `26.1.2` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
@@ -1103,7 +1104,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `pkginfo` | `1.7.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `platformdirs` | `4.11.7` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `platformdirs` | `4.9.4` | hub-rhel9:/usr (python3.12) |
-| `ply` | `3.11` | de-minimal-rhel9:/usr (python3.12), de-supported-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr (python3.12), ee-supported-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr (python3.12), mcp-tools-rhel9:/usr (python3.12) |
+| `ply` | `3.11` | <details><summary>6 images</summary>de-minimal-rhel9:/usr (python3.12)<br>de-supported-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr (python3.12)<br>mcp-tools-rhel9:/usr (python3.12)</details> |
 | `podman` | `5.4.0.1` | eda-controller-rhel9:/usr (python3.12) |
 | `portalocker` | `1.7.1` | ee-supported-rhel9:/usr/local (python3.12) |
 | `prometheus-client` | `0.23.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
@@ -1112,8 +1113,8 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `prometheus-client` | `0.26.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `prompt-toolkit` | `3.0.52` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `prompt-toolkit` | `3.0.53` | lightspeed-rhel9:/var/www/venv (python3.12) |
-| `propcache` | `0.4.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12) |
-| `propcache` | `0.5.2` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `propcache` | `0.4.1` | <details><summary>4 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)</details> |
+| `propcache` | `0.5.2` | <details><summary>4 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `proto-plus` | `1.26.1` | ee-supported-rhel9:/usr/local (python3.12) |
 | `proto-plus` | `1.27.2` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `proto-plus` | `1.28.2` | lightspeed-rhel9:/var/www/venv (python3.12) |
@@ -1138,7 +1139,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `psycopg2` | `2.9.11` | metrics-service-rhel9:/usr (python3.12) |
 | `psycopg2-binary` | `2.9.12` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `ptyprocess` | `0.6.0` | controller-rhel9:/usr (python3.9) |
-| `ptyprocess` | `0.7.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), eda-controller-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), receptor-rhel9:/usr (python3.12) |
+| `ptyprocess` | `0.7.0` | <details><summary>8 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>receptor-rhel9:/usr (python3.12)</details> |
 | `pulp-ansible` | `0.30.0` | hub-rhel9:/usr (python3.12) |
 | `pulp-container` | `2.27.10` | hub-rhel9:/usr (python3.12) |
 | `pulp-glue` | `0.38.2` | hub-rhel9:/usr (python3.12) |
@@ -1147,12 +1148,12 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `py-deviceid` | `0.1.1` | ee-supported-rhel9:/usr/local (python3.12) |
 | `pyaml` | `26.2.1` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `pyang` | `2.5.3` | ee-supported-rhel9:/usr/local (python3.12) |
-| `pyasn1` | `0.6.4` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
-| `pyasn1-modules` | `0.4.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `pyasn1` | `0.6.4` | <details><summary>7 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
+| `pyasn1-modules` | `0.4.2` | <details><summary>7 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `pycares` | `4.11.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), hub-rhel9:/usr (python3.12) |
 | `pycares` | `4.4.0` | ee-supported-rhel9:/usr/local (python3.12) |
 | `pycodestyle` | `2.11.1` | hub-rhel9:/usr (python3.12) |
-| `pycparser` | `2.20` | de-minimal-rhel9:/usr (python3.12), de-supported-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr (python3.12), ee-supported-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr (python3.12), mcp-tools-rhel9:/usr (python3.12) |
+| `pycparser` | `2.20` | <details><summary>6 images</summary>de-minimal-rhel9:/usr (python3.12)<br>de-supported-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr (python3.12)<br>mcp-tools-rhel9:/usr (python3.12)</details> |
 | `pycparser` | `2.21` | eda-controller-rhel9:/usr (python3.12) |
 | `pycparser` | `2.22` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
 | `pycparser` | `2.23` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
@@ -1173,10 +1174,10 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `pygithub` | `2.8.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `pygments` | `2.20.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
 | `pygments` | `2.21.0` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
-| `pygobject` | `3.40.1` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `pygobject` | `3.40.1` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `pygtrie` | `2.5.0` | hub-rhel9:/usr (python3.12) |
-| `pyinotify` | `0.9.6` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
-| `pyjwt` | `2.13.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), mcp-tools-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `pyinotify` | `0.9.6` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
+| `pyjwt` | `2.13.0` | <details><summary>9 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `pykerberos` | `1.2.4` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `pynacl` | `1.5.0` | eda-controller-rhel9:/usr (python3.12) |
 | `pynacl` | `1.6.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
@@ -1186,18 +1187,18 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `pyopenssl` | `26.1.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `pyopenssl` | `26.4.0` | ee-minimal-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
 | `pyparsing` | `2.4.7` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
-| `pyparsing` | `3.3.2` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `pyparsing` | `3.3.2` | <details><summary>4 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `pypsrp` | `0.9.1` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `pyrad` | `2.5.4` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
 | `pyrfc3339` | `2.1.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `pyrsistent` | `0.19.3` | eda-controller-rhel9:/usr (python3.12) |
 | `pysequoia` | `0.1.33` | hub-rhel9:/usr (python3.12) |
-| `pysocks` | `1.7.1` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `pysocks` | `1.7.1` | <details><summary>8 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `pyspnego` | `0.12.1` | de-supported-rhel9:/usr/local (python3.12) |
 | `pyspnego` | `0.12.2` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
-| `python-daemon` | `3.1.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), eda-controller-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), receptor-rhel9:/usr (python3.12) |
+| `python-daemon` | `3.1.2` | <details><summary>7 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>receptor-rhel9:/usr (python3.12)</details> |
 | `python-dateutil` | `2.8.2` | eda-controller-rhel9:/usr (python3.12) |
-| `python-dateutil` | `2.9.0.post0` | controller-rhel9:/usr (python3.9), controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), eda-controller-ui-rhel9:/usr (python3.9), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), hub-web-rhel9:/usr (python3.9), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `python-dateutil` | `2.9.0.post0` | <details><summary>14 environments in 13 images</summary>controller-rhel9:/usr (python3.9)<br>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>hub-web-rhel9:/usr (python3.9)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `python-dotenv` | `1.2.2` | lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
 | `python-dsv-sdk` | `1.0.4` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), eda-controller-rhel9:/usr (python3.12) |
 | `python-gnupg` | `0.5.2` | eda-controller-rhel9:/usr (python3.12) |
@@ -1216,35 +1217,35 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `pyvmomi` | `8.0.3.0.1` | ee-supported-rhel9:/usr/local (python3.12) |
 | `pywinrm` | `0.5.0` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `pyyaml` | `5.4.1` | controller-rhel9:/usr (python3.9) |
-| `pyyaml` | `6.0.1` | controller-rhel9:/usr (python3.12), de-minimal-rhel9:/usr (python3.12), de-supported-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr (python3.12), ee-supported-rhel9:/usr (python3.12), lightspeed-rhel9:/usr (python3.12) |
+| `pyyaml` | `6.0.1` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.12)<br>de-minimal-rhel9:/usr (python3.12)<br>de-supported-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr (python3.12)<br>ee-supported-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/usr (python3.12)</details> |
 | `pyyaml` | `6.0.2` | eda-controller-rhel9:/usr (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
-| `pyyaml` | `6.0.3` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), mcp-tools-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12), receptor-rhel9:/usr (python3.12) |
+| `pyyaml` | `6.0.3` | <details><summary>7 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)<br>metrics-service-rhel9:/usr (python3.12)<br>receptor-rhel9:/usr (python3.12)</details> |
 | `pyzstd` | `0.18.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `receptorctl` | `1.6.8` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `redis` | `7.0.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `redis` | `7.1.1` | hub-rhel9:/usr (python3.12) |
 | `redis` | `7.4.0` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
-| `referencing` | `0.36.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
-| `referencing` | `0.37.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
+| `referencing` | `0.36.2` | <details><summary>5 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
+| `referencing` | `0.37.0` | <details><summary>5 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)</details> |
 | `regex` | `2026.5.9` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
-| `requests` | `2.25.1` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `requests` | `2.25.1` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `requests` | `2.31.0` | eda-controller-rhel9:/usr (python3.12) |
 | `requests` | `2.32.3` | gateway-rhel9:/opt/aap-gateway/venv (python3.12), gateway-rhel9:/usr (python3.12) |
 | `requests` | `2.32.5` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), hub-rhel9:/usr (python3.12), metrics-service-rhel9:/usr (python3.12) |
 | `requests` | `2.33.1` | lightspeed-rhel9:/var/www/venv (python3.12) |
-| `requests` | `2.34.2` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12) |
+| `requests` | `2.34.2` | <details><summary>5 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)</details> |
 | `requests-credssp` | `2.0.0` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `requests-ntlm` | `1.3.0` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `requests-oauthlib` | `1.3.1` | eda-controller-rhel9:/usr (python3.12) |
-| `requests-oauthlib` | `2.0.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `requests-oauthlib` | `2.0.0` | <details><summary>7 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `requestsexceptions` | `1.4.0` | ee-supported-rhel9:/usr/local (python3.12) |
-| `resolvelib` | `1.0.1` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), eda-controller-rhel9:/usr (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `resolvelib` | `1.0.1` | <details><summary>7 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `rich` | `14.3.3` | mcp-tools-rhel9:/usr/local (python3.12) |
 | `rich` | `15.0.0` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12) |
-| `rpds-py` | `0.24.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), mcp-tools-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `rpds-py` | `0.24.0` | <details><summary>7 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `rpds-py` | `0.27.1` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `rpds-py` | `0.30.0` | hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12) |
-| `rpm` | `4.16.1.3` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `rpm` | `4.16.1.3` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `rsa` | `4.9` | eda-controller-rhel9:/usr (python3.12) |
 | `rsa` | `4.9.1` | ee-supported-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
 | `ruamel-yaml` | `0.19.1` | hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
@@ -1269,7 +1270,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `service-identity` | `21.1.0` | eda-controller-rhel9:/usr (python3.12) |
 | `service-identity` | `24.2.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `service-identity` | `26.1.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
-| `setuptools` | `53.0.0` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `setuptools` | `53.0.0` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `setuptools` | `68.2.2` | ee-minimal-rhel9:/usr (python3.12), ee-supported-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr (python3.12) |
 | `setuptools` | `78.1.1` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
 | `setuptools` | `80.9.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
@@ -1279,9 +1280,9 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `setuptools` | `84.0.0` | metrics-service-rhel9:/usr (python3.12) |
 | `shellingham` | `1.5.4` | lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
 | `shortuuid` | `1.0.13` | mcp-tools-rhel9:/usr/local (python3.12) |
-| `six` | `1.15.0` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `six` | `1.15.0` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `six` | `1.16.0` | eda-controller-rhel9:/usr (python3.12) |
-| `six` | `1.17.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `six` | `1.17.0` | <details><summary>10 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `slack-sdk` | `3.31.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `slack-sdk` | `3.37.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `smmap` | `5.0.2` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
@@ -1297,7 +1298,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `sqlalchemy` | `2.0.49` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `sqlparse` | `0.5.3` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
 | `sqlparse` | `0.5.5` | metrics-service-rhel9:/usr (python3.12) |
-| `sqlparse` | `0.6.0` | eda-controller-rhel9:/usr (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `sqlparse` | `0.6.0` | <details><summary>4 images</summary>eda-controller-rhel9:/usr (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `sse-starlette` | `3.3.4` | mcp-tools-rhel9:/usr/local (python3.12) |
 | `sse-starlette` | `3.4.4` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `stack-data` | `0.6.3` | lightspeed-rhel9:/var/www/venv (python3.12) |
@@ -1305,10 +1306,10 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `std-uritemplate` | `1.0.2` | ee-supported-rhel9:/usr/local (python3.12) |
 | `stevedore` | `3.3.3` | ee-supported-rhel9:/usr/local (python3.12) |
 | `subprocess-tee` | `0.4.2` | hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
-| `subscription-manager` | `1.29.50` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
-| `supervisor` | `4.3.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), gateway-rhel9:/usr (python3.12), lightspeed-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `subscription-manager` | `1.29.50` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
+| `supervisor` | `4.3.0` | <details><summary>4 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>gateway-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/usr/local (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `sympy` | `1.14.0` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
-| `systemd-python` | `234` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `systemd-python` | `234` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `tablib` | `3.10.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `tablib` | `3.9.0` | hub-rhel9:/usr (python3.12) |
 | `tabulate` | `0.10.0` | gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
@@ -1339,8 +1340,8 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `typer` | `0.23.1` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |
 | `typer` | `0.24.1` | mcp-tools-rhel9:/usr/local (python3.12) |
 | `typing-extensions` | `4.12.2` | eda-controller-rhel9:/usr (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12) |
-| `typing-extensions` | `4.15.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12), metrics-service-rhel9:/usr (python3.12) |
-| `typing-extensions` | `4.16.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
+| `typing-extensions` | `4.15.0` | <details><summary>5 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>mcp-tools-rhel9:/usr/local (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
+| `typing-extensions` | `4.16.0` | <details><summary>5 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)</details> |
 | `typing-inspection` | `0.4.2` | ee-supported-rhel9:/usr/local (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), mcp-tools-rhel9:/usr/local (python3.12) |
 | `typing-inspection` | `0.4.4` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `tzdata` | `2024.1` | ee-supported-rhel9:/usr/local (python3.12) |
@@ -1349,11 +1350,11 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `uamqp` | `1.6.8` | ee-supported-rhel9:/usr/local (python3.12) |
 | `ujson` | `5.13.0` | lightspeed-rhel9:/var/www/venv (python3.12) |
 | `uritemplate` | `4.1.1` | eda-controller-rhel9:/usr (python3.12) |
-| `uritemplate` | `4.2.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `uritemplate` | `4.2.0` | <details><summary>5 images</summary>controller-rhel9:/var/lib/awx/venv/awx (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `url-normalize` | `2.2.1` | hub-rhel9:/usr (python3.12) |
-| `urllib3` | `1.26.5` | controller-rhel9:/usr (python3.9), eda-controller-ui-rhel9:/usr (python3.9), hub-web-rhel9:/usr (python3.9), pcp:/usr (python3.9), postgresql-15:/usr (python3.9), redis-6:/usr (python3.9) |
+| `urllib3` | `1.26.5` | <details><summary>6 images</summary>controller-rhel9:/usr (python3.9)<br>eda-controller-ui-rhel9:/usr (python3.9)<br>hub-web-rhel9:/usr (python3.9)<br>pcp:/usr (python3.9)<br>postgresql-15:/usr (python3.9)<br>redis-6:/usr (python3.9)</details> |
 | `urllib3` | `2.6.3` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
-| `urllib3` | `2.7.0` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), eda-controller-rhel9:/usr (python3.12), gateway-rhel9:/opt/aap-gateway/venv (python3.12), gateway-rhel9:/usr (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12), metrics-service-rhel9:/usr (python3.12) |
+| `urllib3` | `2.7.0` | <details><summary>9 environments in 8 images</summary>de-minimal-rhel9:/usr/local (python3.12)<br>de-supported-rhel9:/usr/local (python3.12)<br>eda-controller-rhel9:/usr (python3.12)<br>gateway-rhel9:/opt/aap-gateway/venv (python3.12)<br>gateway-rhel9:/usr (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)<br>lightspeed-rhel9:/var/www/venv (python3.12)<br>metrics-service-rhel9:/usr (python3.12)</details> |
 | `urllib3` | `2.8.0` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12) |
 | `uuid6` | `2025.0.1` | hub-rhel9:/usr (python3.12) |
 | `uvicorn` | `0.42.0` | mcp-tools-rhel9:/usr/local (python3.12) |
@@ -1394,7 +1395,7 @@ Every Python distribution found in any image (`image:environment prefix (python)
 | `xxhash` | `3.8.1` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12) |
 | `yamllint` | `1.38.0` | hub-rhel9:/usr (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
 | `yarl` | `1.22.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12) |
-| `yarl` | `1.23.0` | ee-minimal-rhel9:/usr/local (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12), lightspeed-chatbot-rhel9:/usr/local (python3.12) |
+| `yarl` | `1.23.0` | <details><summary>4 images</summary>ee-minimal-rhel9:/usr/local (python3.12)<br>ee-supported-rhel9:/usr/local (python3.12)<br>hub-rhel9:/usr (python3.12)<br>lightspeed-chatbot-rhel9:/usr/local (python3.12)</details> |
 | `yarl` | `1.24.5` | de-minimal-rhel9:/usr/local (python3.12), de-supported-rhel9:/usr/local (python3.12), lightspeed-rhel9:/var/www/venv (python3.12) |
 | `zipp` | `3.23.0` | controller-rhel9:/var/lib/awx/venv/awx (python3.12), ee-supported-rhel9:/usr/local (python3.12), hub-rhel9:/usr (python3.12) |
 | `zipp` | `3.23.1` | lightspeed-chatbot-rhel9:/usr/local (python3.12) |

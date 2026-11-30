@@ -58,13 +58,15 @@ Generated from the bundle contents; do not edit by hand. Image IDs are config di
 ## RPM Packages (all images)
 
 Every RPM installed in any image of this bundle (`name version-release`). Search this table for a
-package named in a CVE to see which containers ship which version.
+package named in a CVE to see which containers ship which version. Long image lists are
+collapsed; click the summary to expand.
 
 | Package | Version-Release | Images |
 |---|---|---|
 {% for key in rpm_index | sort(case_sensitive=False) %}
 {%   set name, version = key.split('\t') %}
-| `{{ name }}` | `{{ version }}` | {{ rpm_index[key] | unique | join(', ') }} |
+{%   set owners = rpm_index[key] | unique | list %}
+| `{{ name }}` | `{{ version }}` | {{ m.cell_list(owners, ('All ' if owners | length == images | length else '') ~ owners | length ~ ' images') }} |
 {% endfor %}
 
 ## Python Packages (all images)
@@ -76,7 +78,9 @@ Every Python distribution found in any image (`image:environment prefix (python)
 |---|---|---|
 {% for key in pip_index | sort(case_sensitive=False) %}
 {%   set name, version = key.split('\t') %}
-| `{{ name }}` | `{{ version }}` | {{ pip_index[key] | unique | join(', ') }} |
+{%   set owners = pip_index[key] | unique | list %}
+{%   set owner_images = owners | map('regex_replace', ':.*$', '') | unique | list | length %}
+| `{{ name }}` | `{{ version }}` | {{ m.cell_list(owners, ((owners | length ~ ' environments in ') if owners | length != owner_images else '') ~ owner_images ~ (' image' if owner_images == 1 else ' images')) }} |
 {% endfor %}
 
 ## Image Details
