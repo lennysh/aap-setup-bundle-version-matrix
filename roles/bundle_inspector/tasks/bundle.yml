@@ -3,28 +3,29 @@
   ansible.builtin.set_fact:
     _bundle_match: >-
       {{ _bundle_path | basename
-         | regex_search('containerized-setup-bundle-((\d+\.\d+)-.+?)-(x86_64|aarch64|ppc64le|s390x)\.tar\.gz$',
-                        '\1', '\2', '\3') }}
+         | regex_search('^ansible-automation-platform-(containerized-)?setup-bundle-((\d+\.\d+)-.+?)-(x86_64|aarch64|ppc64le|s390x)\.tar\.gz$',
+                        '\1', '\2', '\3', '\4') }}
 
 - name: Derive bundle identifiers
   ansible.builtin.set_fact:
-    _bundle_id: "{{ _bundle_match[0] }}-{{ _bundle_match[2] }}"
-    _bundle_aap: "{{ _bundle_match[1] }}"
-  when: _bundle_match | length == 3
+    _bundle_type: "{{ 'containerized' if _bundle_match[0] else 'rpm' }}"
+    _bundle_id: "{{ _bundle_match[1] }}-{{ _bundle_match[3] }}"
+    _bundle_aap: "{{ _bundle_match[2] }}"
+  when: _bundle_match | length == 4
 
 - name: Check for existing bundle data
   ansible.builtin.stat:
-    path: "{{ bundle_inspector_bundles_root }}/{{ _bundle_aap }}/{{ _bundle_id }}/bundle.yml"
+    path: "{{ bundle_inspector_bundles_root }}/{{ _bundle_type }}/{{ _bundle_aap }}/{{ _bundle_id }}/bundle.yml"
   register: _bundle_existing
-  when: _bundle_match | length == 3
+  when: _bundle_match | length == 4
 
 - name: Decide whether to inspect bundle
   ansible.builtin.set_fact:
     _bundle_skip_reason: >-
       {{
-        'unrecognised file name' if _bundle_match | length != 3
-        else ('AAP ' ~ _bundle_aap ~ ' is older than ' ~ bundle_inspector_min_aap_version)
-          if _bundle_aap is version(bundle_inspector_min_aap_version, '<')
+        'unrecognised file name' if _bundle_match | length != 4
+        else ('AAP ' ~ _bundle_aap ~ ' is older than ' ~ bundle_inspector_min_aap_version[_bundle_type] ~ ' (' ~ _bundle_type ~ ')')
+          if _bundle_aap is version(bundle_inspector_min_aap_version[_bundle_type], '<')
         else 'already inspected (use -e bundle_inspector_force=true)'
           if (_bundle_existing.stat.exists and not (bundle_inspector_force | bool))
         else ''
@@ -38,7 +39,7 @@
 - name: Inspect and record bundle
   when: _bundle_skip_reason | default('', true) | length == 0
   block:
-    - name: "Stream and inspect bundle: {{ _bundle_id }}"
+    - name: "Stream and inspect bundle: {{ _bundle_type ~ ' ' ~ _bundle_id }}"
       ansible.builtin.command:
         argv:
           - "{{ bundle_inspector_python }}"
@@ -55,12 +56,12 @@
 
     - name: Ensure bundle directory exists
       ansible.builtin.file:
-        path: "{{ bundle_inspector_bundles_root }}/{{ _bundle.aap_version }}/{{ _bundle.bundle_id }}"
+        path: "{{ bundle_inspector_bundles_root }}/{{ _bundle.installer_type }}/{{ _bundle.aap_version }}/{{ _bundle.bundle_id }}"
         state: directory
         mode: "0755"
 
     - name: Write bundle vars file
       ansible.builtin.template:
         src: bundle_var.yml.j2
-        dest: "{{ bundle_inspector_bundles_root }}/{{ _bundle.aap_version }}/{{ _bundle.bundle_id }}/bundle.yml"
+        dest: "{{ bundle_inspector_bundles_root }}/{{ _bundle.installer_type }}/{{ _bundle.aap_version }}/{{ _bundle.bundle_id }}/bundle.yml"
         mode: "0644"

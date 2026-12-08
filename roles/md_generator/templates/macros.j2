@@ -30,3 +30,11 @@
 <details><summary>{{ summary }}</summary>{{ items | join('<br>') }}</details>
 {%- endif -%}
 {%- endmacro -%}
+
+{%- macro type_label(installer_type) -%}
+{{ 'Containerized' if installer_type == 'containerized' else 'RPM' }}
+{%- endmacro -%}
+
+{%- macro aap_versions_for(bundles, installer_type) -%}
+{{ bundles | selectattr('installer_type', 'equalto', installer_type) | map(attribute='aap_version') | unique | sort(reverse=True) | join(' ') }}
+{%- endmacro -%}

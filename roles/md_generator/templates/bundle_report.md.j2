@@ -17,13 +17,25 @@
 {%     endfor %}
 {%   endfor %}
 {% endfor %}
-[All AAP versions](../../../README.md) / [AAP {{ bundle.aap_version }}](../README.md) / {{ bundle.bundle_version }}
+{# ---- RPM setup bundles: packages shipped in bundle/packages/<repo>/repos ---- #}
+{% set is_rpm = bundle.installer_type == 'rpm' %}
+{% set bundled_rpm_index = {} %}
+{% for repo in bundle.rpm_repositories | default([]) %}
+{%   for pkg in repo.packages %}
+{%     set parts = pkg.split(' ', 1) + [''] %}
+{%     set _ = bundled_rpm_index.setdefault(parts[0] ~ '\t' ~ parts[1], []).append(repo.repo) %}
+{%   endfor %}
+{% endfor %}
+[All bundles](../../../../README.md) / [{{ m.type_label(bundle.installer_type) }} AAP {{ bundle.aap_version }}](../README.md) / {{ bundle.bundle_version }}
 
-# AAP Containerized Setup Bundle {{ bundle.bundle_version }} ({{ bundle.architecture }})
+# AAP {{ m.type_label(bundle.installer_type) }} Setup Bundle {{ bundle.bundle_version }} ({{ bundle.architecture }})
 
 - **Bundle file:** `{{ bundle.bundle_file }}`
 - **AAP version:** {{ bundle.aap_version }}
 - **Bundle created:** {{ bundle.bundle_created | default('N/A', true) }}
+{% if is_rpm %}
+- **Bundled RPM packages:** {{ bundled_rpm_index | length }} ({{ bundle.rpm_repositories | map(attribute='repo') | join(', ') }} repos)
+{% endif %}
 - **Container images:** {{ images | length }}
 - **Distinct RPM package versions:** {{ rpm_index | length }}
 - **Distinct Python package versions:** {{ pip_index | length }}
@@ -37,6 +49,9 @@ Generated from the bundle contents; do not edit by hand. Image IDs are config di
 
 ## Contents
 
+{% if is_rpm %}
+- [Bundled RPM Packages](#bundled-rpm-packages)
+{% endif %}
 - [Container Images](#container-images)
 - [RPM Packages (all images)](#rpm-packages-all-images)
 - [Python Packages (all images)](#python-packages-all-images)
@@ -47,6 +62,29 @@ Generated from the bundle contents; do not edit by hand. Image IDs are config di
 - [Installer Collections](#installer-collections)
 - [Bundled Collections](#bundled-collections)
 
+{% if is_rpm %}
+## Bundled RPM Packages
+
+RPMs shipped in the bundle's offline yum repositories (`bundle/packages/<repo>/repos`, source RPMs
+excluded). These are what the installer puts on your AAP hosts.
+
+> [!NOTE]
+> An RPM install also pulls base OS packages (for example `openssl`, `glibc`, `nginx`) from your own
+> RHEL repositories. Those are **not** in the bundle and not listed here, so check your hosts directly
+> for them.
+
+| Package | Version-Release | Repos |
+|---|---|---|
+{% for key in bundled_rpm_index | sort(case_sensitive=False) %}
+{%   set name, version = key.split('\t') %}
+| `{{ name }}` | `{{ version }}` | {{ bundled_rpm_index[key] | unique | join(', ') }} |
+{% endfor %}
+
+{% for repo in bundle.rpm_repositories | default([]) %}
+{{ m.text_block(repo.packages, 'Bundled RPM packages: ' ~ repo.repo) }}
+
+{% endfor %}
+{% endif %}
 ## Container Images
 
 | Image | Tag in Bundle | Version | Release | Image ID | RHEL Version | Python | Ansible Core | RPMs | Python Pkgs | Collections |

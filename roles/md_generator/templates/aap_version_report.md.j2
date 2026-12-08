@@ -1,12 +1,23 @@
-{% set version_bundles = bundles | selectattr('aap_version', 'equalto', aap_version) | list %}
-[All AAP versions](../../README.md) / AAP {{ aap_version }}
+{% import 'macros.j2' as m with context %}
+{% set version_bundles = bundles | selectattr('installer_type', 'equalto', installer_type) | selectattr('aap_version', 'equalto', aap_version) | list %}
+[All bundles](../../../README.md) / {{ m.type_label(installer_type) }} AAP {{ aap_version }}
 
-# AAP {{ aap_version }} Containerized Setup Bundles
+# AAP {{ aap_version }} {{ m.type_label(installer_type) }} Setup Bundles
 
 > [!IMPORTANT]
 > Community resource, not official Red Hat data. Confirm CVE impact and fixes with
 > [Red Hat Security Advisories and errata](https://access.redhat.com/security/security-updates/).
 
+{% if installer_type == 'rpm' %}
+{{ version_bundles | length }} bundle(s), newest first. Each bundle page lists the RPM packages shipped in the
+bundle's offline repositories and every bundled container image, with package tables for CVE triage.
+
+| Bundle (Click for details) | Bundle Created | Architecture | Bundled RPMs | Images |
+| :------------------------- | :------------- | :----------- | -----------: | -----: |
+{% for bundle in version_bundles %}
+| [{{ bundle.bundle_version }}](./{{ bundle.bundle_id }}/README.md) | {{ bundle.bundle_created | default('N/A', true) }} | {{ bundle.architecture }} | {{ bundle.rpm_repositories | default([]) | map(attribute='packages') | map('length') | sum }} | {{ bundle.images | length }} |
+{% endfor %}
+{% else %}
 {{ version_bundles | length }} bundle(s), newest first. Each bundle page lists every container image
 it ships, with consolidated RPM and Python package tables for CVE triage.
 
@@ -15,3 +26,4 @@ it ships, with consolidated RPM and Python package tables for CVE triage.
 {% for bundle in version_bundles %}
 | [{{ bundle.bundle_version }}](./{{ bundle.bundle_id }}/README.md) | {{ bundle.bundle_created | default('N/A', true) }} | {{ bundle.architecture }} | {{ bundle.images | length }} |
 {% endfor %}
+{% endif %}

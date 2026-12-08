@@ -1,11 +1,20 @@
-## 📦 Inspected Bundles by AAP Version
+{% import 'macros.j2' as m with context %}
+{% for installer_type, intro in [
+     ('containerized', 'Containerized installer bundles (`ansible-automation-platform-containerized-setup-bundle-*`). Each bundle page lists every container image with its RPM, Python and collection versions.'),
+     ('rpm', 'RPM installer offline bundles (`ansible-automation-platform-setup-bundle-*`). Each bundle page lists the RPMs shipped in the bundle plus its bundled execution and decision environment images.')] %}
+{%   set type_bundles = bundles | selectattr('installer_type', 'equalto', installer_type) | list %}
+{%   if type_bundles %}
+## 📦 {{ m.type_label(installer_type) }} Setup Bundles
 
-Pick your AAP version to see every inspected bundle for it, newest first.
+{{ intro }}
 
 | AAP Version (Click for bundles) | Bundles | Latest Bundle | Latest Bundle Created |
 | :------------------------------ | ------: | :------------ | :-------------------- |
-{% for aap_version in aap_versions %}
-{%   set version_bundles = bundles | selectattr('aap_version', 'equalto', aap_version) | list %}
-{%   set latest = version_bundles | first %}
-| [AAP {{ aap_version }}](./bundles/{{ aap_version }}/README.md) | {{ version_bundles | length }} | [{{ latest.bundle_version }}](./bundles/{{ aap_version }}/{{ latest.bundle_id }}/README.md) | {{ latest.bundle_created | default('N/A', true) }} |
+{%     for aap_version in m.aap_versions_for(bundles, installer_type).split() %}
+{%       set version_bundles = type_bundles | selectattr('aap_version', 'equalto', aap_version) | list %}
+{%       set latest = version_bundles | first %}
+| [AAP {{ aap_version }}](./bundles/{{ installer_type }}/{{ aap_version }}/README.md) | {{ version_bundles | length }} | [{{ latest.bundle_version }}](./bundles/{{ installer_type }}/{{ aap_version }}/{{ latest.bundle_id }}/README.md) | {{ latest.bundle_created | default('N/A', true) }} |
+{%     endfor %}
+
+{%   endif %}
 {% endfor %}

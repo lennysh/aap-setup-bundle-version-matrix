@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inventory every container image inside an AAP containerized setup bundle.
+"""Inventory an AAP setup bundle (containerized or RPM): bundled RPMs and every container image.
 
 Usage: inspect_bundle.py <bundle.tar.gz>
 
@@ -24,11 +24,16 @@ import sys
 import tarfile
 import tempfile
 
+# Containerized and RPM setup bundles share a naming scheme apart from "containerized-".
 BUNDLE_RE = re.compile(
-    r"^ansible-automation-platform-containerized-setup-bundle-"
+    r"^ansible-automation-platform-(?P<type>containerized-)?setup-bundle-"
     r"(?P<version>(?P<aap>\d+\.\d+)-.+?)-(?P<arch>x86_64|aarch64|ppc64le|s390x)\.tar\.gz$"
 )
-IMAGE_MEMBER_RE = re.compile(r"(^|/)bundle/images/(?P<file>[^/]+\.tar(\.gz)?)$")
+# Containerized bundles ship images as *.tar.gz, RPM bundles as *.tgz.
+IMAGE_MEMBER_RE = re.compile(r"(^|/)bundle/images/(?P<file>[^/]+\.(?:tar|tar\.gz|tgz))$")
+# Binary RPMs in an RPM bundle's per-OS yum repos (bundle/packages/el9/repos/*.rpm);
+# source RPMs live under repos/source/ and are ignored.
+BUNDLED_RPM_RE = re.compile(r"(^|/)bundle/packages/(?P<repo>[^/]+)/repos/(?P<file>[^/]+)\.rpm$")
 BUNDLED_COLLECTION_RE = re.compile(
     r"(^|/)bundle/collections/(?P<kind>[^/]+)/(?P<ns>[a-z0-9_]+)-(?P<name>[a-z0-9_]+)-(?P<ver>[^/]+?)\.tar\.gz$"
 )
@@ -288,12 +293,20 @@ def inspect_image(fileobj, file_name):
     }
 
 
+def rpm_nvr(file_stem):
+    """'automation-hub-4.11.16-1.el9ap.noarch' -> 'automation-hub 4.11.16-1.el9ap'."""
+    nvr = file_stem.rsplit(".", 1)[0]
+    name, version, release = nvr.rsplit("-", 2)
+    return f"{name} {version}-{release}"
+
+
 def inspect_bundle(path):
     base = os.path.basename(path)
     match = BUNDLE_RE.match(base)
     if not match:
-        raise SystemExit(f"{base}: not an AAP containerized setup bundle file name")
-    images, bundled, installer = [], set(), set()
+        raise SystemExit(f"{base}: not an AAP setup bundle file name")
+    installer_type = "containerized" if match["type"] else "rpm"
+    images, bundled, installer, rpm_repos = [], set(), set(), {}
     # The gzip header MTIME records when the bundle tarball was written; fall back to
     # the top-level directory's mtime if the header was zeroed.
     with open(path, "rb") as fh:
@@ -309,14 +322,17 @@ def inspect_bundle(path):
                 continue
             if not m.isfile():
                 continue
-            if coll := BUNDLED_COLLECTION_RE.search(name):
+            if (rpm := BUNDLED_RPM_RE.search(name)) and not rpm["file"].endswith(".src"):
+                rpm_repos.setdefault(rpm["repo"], set()).add(rpm_nvr(rpm["file"]))
+            elif coll := BUNDLED_COLLECTION_RE.search(name):
                 bundled.add(f"{coll['ns']}.{coll['name']} {coll['ver']} ({coll['kind']})")
             elif img := IMAGE_MEMBER_RE.search(name):
                 print(f"inspecting {img['file']}", file=sys.stderr, flush=True)
                 images.append(inspect_image(bundle.extractfile(m), img["file"]))
-    return {
+    result = {
         "bundle_file": base,
         "bundle_id": f"{match['version']}-{match['arch']}",
+        "installer_type": installer_type,
         # Natural sort key so 2.7-12.4 sorts after 2.7-4 in generated tables.
         "sort_key": re.sub(r"\d+", lambda d: d.group(0).zfill(10), match["version"]),
         "bundle_version": match["version"],
@@ -328,8 +344,14 @@ def inspect_bundle(path):
         "architecture": match["arch"],
         "installer_collections": sorted(installer),
         "bundled_collections": sorted(bundled),
-        "images": sorted(images, key=lambda i: i["repo"]),
     }
+    if installer_type == "rpm":
+        result["rpm_repositories"] = [
+            {"repo": repo, "packages": sorted(pkgs, key=str.lower)}
+            for repo, pkgs in sorted(rpm_repos.items())
+        ]
+    result["images"] = sorted(images, key=lambda i: i["repo"])
+    return result
 
 
 if __name__ == "__main__":

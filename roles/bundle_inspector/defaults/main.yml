@@ -2,15 +2,17 @@
 # Directory containing downloaded bundles (required, e.g. -e bundle_dir=~/Downloads)
 bundle_dir: ""
 
-# File name pattern(s) for containerized setup bundles. RPM-based setup bundles
-# (ansible-automation-platform-setup-bundle-*) are intentionally not matched.
+# File name patterns for setup bundles: containerized and RPM (offline) setup bundles.
 bundle_inspector_patterns:
   - "ansible-automation-platform-containerized-setup-bundle-*.tar.gz"
+  - "ansible-automation-platform-setup-bundle-*.tar.gz"
 
-# Oldest AAP release to inspect (containerized installer is GA from 2.5).
-bundle_inspector_min_aap_version: "2.5"
+# Oldest AAP release to inspect, per installer type.
+bundle_inspector_min_aap_version:
+  containerized: "2.5"
+  rpm: "2.4"
 
-# Re-inspect bundles that already have bundles/<bundle_id>/bundle.yml
+# Re-inspect bundles that already have bundles/<type>/<aap>/<bundle_id>/bundle.yml
 bundle_inspector_force: false
 
 # Where generated data is written
