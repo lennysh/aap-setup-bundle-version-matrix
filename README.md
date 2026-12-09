@@ -31,9 +31,9 @@ RPM installer offline bundles (`ansible-automation-platform-setup-bundle-*`). Ea
 
 | AAP Version (Click for bundles) | Bundles | Latest Bundle | Latest Bundle Created |
 | :------------------------------ | ------: | :------------ | :-------------------- |
-| [AAP 2.6](./bundles/rpm/2.6/README.md) | 1 | [2.6-9.5](./bundles/rpm/2.6/2.6-9.5-x86_64/README.md) | 2026-12-04 15:21:55 UTC |
-| [AAP 2.5](./bundles/rpm/2.5/README.md) | 1 | [2.5-23.11](./bundles/rpm/2.5/2.5-23.11-x86_64/README.md) | 2026-12-02 15:41:49 UTC |
-| [AAP 2.4](./bundles/rpm/2.4/README.md) | 1 | [2.4-16.11](./bundles/rpm/2.4/2.4-16.11-x86_64/README.md) | 2026-12-01 22:45:43 UTC |
+| [AAP 2.6](./bundles/rpm/2.6/README.md) | 23 | [2.6-9.5](./bundles/rpm/2.6/2.6-9.5-x86_64/README.md) | 2026-12-04 15:21:55 UTC |
+| [AAP 2.5](./bundles/rpm/2.5/README.md) | 42 | [2.5-23.11](./bundles/rpm/2.5/2.5-23.11-x86_64/README.md) | 2026-12-02 15:41:49 UTC |
+| [AAP 2.4](./bundles/rpm/2.4/README.md) | 48 | [2.4-16.11](./bundles/rpm/2.4/2.4-16.11-x86_64/README.md) | 2026-12-01 22:45:43 UTC |
 
 [comment]: <> (END Ansible Managed)
 
