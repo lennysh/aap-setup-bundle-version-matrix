@@ -6,11 +6,12 @@
 > Community resource, not official Red Hat data. Confirm CVE impact and fixes with
 > [Red Hat Security Advisories and errata](https://access.redhat.com/security/security-updates/).
 
-14 bundle(s), newest first. Each bundle page lists every container image
+15 bundle(s), newest first. Each bundle page lists every container image
 it ships, with consolidated RPM and Python package tables for CVE triage.
 
 | Bundle (Click for details) | Bundle Created | Architecture | Images |
 | :------------------------- | :------------- | :----------- | -----: |
+| [2.7-13](./2.7-13-x86_64/README.md) | 2026-12-08 00:07:10 UTC | x86_64 | 21 |
 | [2.7-12.5](./2.7-12.5-x86_64/README.md) | 2026-12-04 15:16:47 UTC | x86_64 | 21 |
 | [2.7-12.4](./2.7-12.4-x86_64/README.md) | 2026-11-20 13:05:26 UTC | x86_64 | 21 |
 | [2.7-12.3](./2.7-12.3-x86_64/README.md) | 2026-11-11 19:00:35 UTC | x86_64 | 21 |

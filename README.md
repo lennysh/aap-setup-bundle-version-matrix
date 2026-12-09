@@ -21,7 +21,7 @@ Containerized installer bundles (`ansible-automation-platform-containerized-setu
 
 | AAP Version (Click for bundles) | Bundles | Latest Bundle | Latest Bundle Created |
 | :------------------------------ | ------: | :------------ | :-------------------- |
-| [AAP 2.7](./bundles/containerized/2.7/README.md) | 14 | [2.7-12.5](./bundles/containerized/2.7/2.7-12.5-x86_64/README.md) | 2026-12-04 15:16:47 UTC |
+| [AAP 2.7](./bundles/containerized/2.7/README.md) | 15 | [2.7-13](./bundles/containerized/2.7/2.7-13-x86_64/README.md) | 2026-12-08 00:07:10 UTC |
 | [AAP 2.6](./bundles/containerized/2.6/README.md) | 23 | [2.6-14.5](./bundles/containerized/2.6/2.6-14.5-x86_64/README.md) | 2026-12-04 15:31:59 UTC |
 | [AAP 2.5](./bundles/containerized/2.5/README.md) | 43 | [2.5-25.10](./bundles/containerized/2.5/2.5-25.10-x86_64/README.md) | 2026-12-02 14:24:57 UTC |
 
