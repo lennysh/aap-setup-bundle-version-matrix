@@ -21,9 +21,9 @@ Containerized installer bundles (`ansible-automation-platform-containerized-setu
 
 | AAP Version (Click for bundles) | Bundles | Latest Bundle | Latest Bundle Created |
 | :------------------------------ | ------: | :------------ | :-------------------- |
-| [AAP 2.7](./bundles/containerized/2.7/README.md) | 15 | [2.7-13](./bundles/containerized/2.7/2.7-13-x86_64/README.md) | 2026-12-08 00:07:10 UTC |
-| [AAP 2.6](./bundles/containerized/2.6/README.md) | 23 | [2.6-14.5](./bundles/containerized/2.6/2.6-14.5-x86_64/README.md) | 2026-12-04 15:31:59 UTC |
-| [AAP 2.5](./bundles/containerized/2.5/README.md) | 43 | [2.5-25.10](./bundles/containerized/2.5/2.5-25.10-x86_64/README.md) | 2026-12-02 14:24:57 UTC |
+| [AAP 2.7](./bundles/containerized/2.7/README.md) | 16 | [2.7-13.1](./bundles/containerized/2.7/2.7-13.1-x86_64/README.md) | 2026-12-16 04:31:10 UTC |
+| [AAP 2.6](./bundles/containerized/2.6/README.md) | 24 | [2.6-15](./bundles/containerized/2.6/2.6-15-x86_64/README.md) | 2026-12-16 16:01:09 UTC |
+| [AAP 2.5](./bundles/containerized/2.5/README.md) | 44 | [2.5-25.11](./bundles/containerized/2.5/2.5-25.11-x86_64/README.md) | 2026-12-15 14:21:18 UTC |
 
 ## 📦 RPM Setup Bundles
 
@@ -31,8 +31,8 @@ RPM installer offline bundles (`ansible-automation-platform-setup-bundle-*`). Ea
 
 | AAP Version (Click for bundles) | Bundles | Latest Bundle | Latest Bundle Created |
 | :------------------------------ | ------: | :------------ | :-------------------- |
-| [AAP 2.6](./bundles/rpm/2.6/README.md) | 23 | [2.6-9.5](./bundles/rpm/2.6/2.6-9.5-x86_64/README.md) | 2026-12-04 15:21:55 UTC |
-| [AAP 2.5](./bundles/rpm/2.5/README.md) | 42 | [2.5-23.11](./bundles/rpm/2.5/2.5-23.11-x86_64/README.md) | 2026-12-02 15:41:49 UTC |
+| [AAP 2.6](./bundles/rpm/2.6/README.md) | 24 | [2.6-9.6](./bundles/rpm/2.6/2.6-9.6-x86_64/README.md) | 2026-12-16 12:48:22 UTC |
+| [AAP 2.5](./bundles/rpm/2.5/README.md) | 43 | [2.5-23.12](./bundles/rpm/2.5/2.5-23.12-x86_64/README.md) | 2026-12-15 21:57:37 UTC |
 | [AAP 2.4](./bundles/rpm/2.4/README.md) | 49 | [2.4-16.12](./bundles/rpm/2.4/2.4-16.12-x86_64/README.md) | 2026-12-14 18:53:23 UTC |
 
 [comment]: <> (END Ansible Managed)

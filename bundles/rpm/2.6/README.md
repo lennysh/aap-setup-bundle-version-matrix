@@ -6,11 +6,12 @@
 > Community resource, not official Red Hat data. Confirm CVE impact and fixes with
 > [Red Hat Security Advisories and errata](https://access.redhat.com/security/security-updates/).
 
-23 bundle(s), newest first. Each bundle page lists the RPM packages shipped in the
+24 bundle(s), newest first. Each bundle page lists the RPM packages shipped in the
 bundle's offline repositories and every bundled container image, with package tables for CVE triage.
 
 | Bundle (Click for details) | Bundle Created | Architecture | Bundled RPMs | Images |
 | :------------------------- | :------------- | :----------- | -----------: | -----: |
+| [2.6-9.6](./2.6-9.6-x86_64/README.md) | 2026-12-16 12:48:22 UTC | x86_64 | 346 | 5 |
 | [2.6-9.5](./2.6-9.5-x86_64/README.md) | 2026-12-04 15:21:55 UTC | x86_64 | 344 | 5 |
 | [2.6-9.4](./2.6-9.4-x86_64/README.md) | 2026-11-20 18:25:29 UTC | x86_64 | 344 | 5 |
 | [2.6-9.3](./2.6-9.3-x86_64/README.md) | 2026-11-05 23:19:02 UTC | x86_64 | 345 | 5 |
