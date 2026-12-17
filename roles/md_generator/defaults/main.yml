@@ -1,3 +1,7 @@
 ---
 md_generator_bundles_root: "{{ playbook_dir }}/bundles"
 md_generator_root_readme: "{{ playbook_dir }}/README.md"
+# Only regenerate the pages of these bundles (and their AAP version index pages). Entries are
+# "<type>/<aap>/<id>" (a leading "bundles/" or trailing "/bundle.yml" is accepted). Empty = all.
+# The root README tables are always rebuilt from every bundle.
+md_generator_bundle_paths: []

@@ -60,7 +60,7 @@ Do **not** edit `bundles/**/README.md` or the tables above by hand. They are gen
 
 ### Backfilling with ORAS (optional)
 
-If you have access to the `quay.io/aap/containerized-installer` and `quay.io/aap/rpm-installer` ORAS repositories, `scripts/backfill_oras.sh` fetches bundles that are not yet in `bundles/`, one at a time: pull, inspect, then delete. Only one tarball is on disk at any moment, and markdown is regenerated once at the end. Re-running it picks up where it left off. Development snapshots (`0.git…` versions) are skipped unless `INCLUDE_DEV=true`.
+If you have access to the `quay.io/aap/containerized-installer` and `quay.io/aap/rpm-installer` ORAS repositories, `scripts/backfill_oras.sh` fetches bundles that are not yet in `bundles/`, one at a time: pull, inspect, then delete. Only one tarball is on disk at any moment, and at the end markdown is regenerated only for the newly added bundles (plus their AAP version index pages and the root tables). Re-running it picks up where it left off. Development snapshots (`0.git…` versions) are skipped unless `INCLUDE_DEV=true`.
 
 ```bash
 oras login quay.io
@@ -107,6 +107,9 @@ ansible-playbook bundle_inspector.yml -e bundle_dir=~/Downloads -e bundle_inspec
 
 # Regenerate markdown only
 ansible-playbook md_generator.yml
+
+# Regenerate markdown for specific bundles only (root tables are always rebuilt)
+ansible-playbook md_generator.yml -e '{"md_generator_bundle_paths": ["rpm/2.6/2.6-9.6-x86_64"]}'
 
 # Inspect a single bundle by hand (JSON on stdout)
 python3 -I roles/bundle_inspector/files/inspect_bundle.py /path/to/bundle.tar.gz

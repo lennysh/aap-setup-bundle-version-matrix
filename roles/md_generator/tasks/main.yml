@@ -1,29 +1,43 @@
 ---
-- name: Load all bundle vars files
-  ansible.builtin.include_vars:
-    dir: "{{ md_generator_bundles_root }}"
-    files_matching: '^bundle\.yml$'
-    name: _bundles_by_id
+# The index pages work from slim per-bundle summaries, and each bundle.yml is only loaded for its
+# own page: holding every full bundle in Ansible facts at once is very slow.
+- name: Summarize all bundles
+  ansible.builtin.command:
+    argv:
+      - "{{ ansible_playbook_python }}"
+      - "{{ role_path }}/files/bundle_summaries.py"
+      - "{{ md_generator_bundles_root }}"
+  register: _summaries
+  changed_when: false
 
-- name: Sort bundles newest first and build installer-type/AAP-version groups
+- name: Store bundle summaries, newest first
   ansible.builtin.set_fact:
-    bundles: "{{ _bundles_by_id.values() | sort(attribute='sort_key', reverse=True) }}"
+    bundles: "{{ _summaries.stdout | from_json }}"
+
+- name: Select the bundles and installer-type/AAP-version groups to regenerate
+  vars:
+    _wanted: "{{ md_generator_bundle_paths | map('regex_replace', '^(bundles/)?(.*?)/?(bundle\\.yml)?$', '\\2') | list }}"
+    _selected: "{{ bundles | selectattr('path', 'in', _wanted) | list if _wanted else bundles }}"
+  ansible.builtin.set_fact:
+    report_bundles: "{{ _selected }}"
     # Group keys look like "rpm/0000000002.0000000004"; sort_key starts with the zero-padded
     # AAP version, so sorting the keys sorts AAP versions correctly within each installer type.
     version_groups: >-
-      {{ _bundles_by_id.values() | map(attribute='installer_type')
-         | zip(_bundles_by_id.values() | map(attribute='sort_key') | map('split', '-') | map('first'))
+      {{ _selected | map(attribute='installer_type')
+         | zip(_selected | map(attribute='sort_key') | map('split', '-') | map('first'))
          | map('join', '/') | unique | sort(reverse=True) | list }}
 
 - name: Generate per-bundle README files
+  vars:
+    bundle: "{{ (lookup('ansible.builtin.file', md_generator_bundles_root ~ '/' ~ summary.path ~ '/bundle.yml') | from_yaml).values() | first }}"
   ansible.builtin.template:
     src: bundle_report.md.j2
-    dest: "{{ md_generator_bundles_root }}/{{ bundle.installer_type }}/{{ bundle.aap_version }}/{{ bundle.bundle_id }}/README.md"
+    dest: "{{ md_generator_bundles_root }}/{{ summary.path }}/README.md"
     mode: "0644"
-  loop: "{{ bundles }}"
+  loop: "{{ report_bundles }}"
   loop_control:
-    loop_var: bundle
-    label: "{{ bundle.installer_type }}/{{ bundle.bundle_id }}"
+    loop_var: summary
+    label: "{{ summary.path }}"
 
 - name: Generate per-installer-type, per-AAP-version README files
   vars:

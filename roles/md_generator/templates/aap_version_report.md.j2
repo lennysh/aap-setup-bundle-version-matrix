@@ -15,7 +15,7 @@ bundle's offline repositories and every bundled container image, with package ta
 | Bundle (Click for details) | Bundle Created | Architecture | Bundled RPMs | Images |
 | :------------------------- | :------------- | :----------- | -----------: | -----: |
 {% for bundle in version_bundles %}
-| [{{ bundle.bundle_version }}](./{{ bundle.bundle_id }}/README.md) | {{ bundle.bundle_created | default('N/A', true) }} | {{ bundle.architecture }} | {{ bundle.rpm_repositories | default([]) | map(attribute='packages') | map('length') | sum }} | {{ bundle.images | length }} |
+| [{{ bundle.bundle_version }}](./{{ bundle.bundle_id }}/README.md) | {{ bundle.bundle_created | default('N/A', true) }} | {{ bundle.architecture }} | {{ bundle.rpm_count }} | {{ bundle.image_count }} |
 {% endfor %}
 {% else %}
 {{ version_bundles | length }} bundle(s), newest first. Each bundle page lists every container image
@@ -24,6 +24,6 @@ it ships, with consolidated RPM and Python package tables for CVE triage.
 | Bundle (Click for details) | Bundle Created | Architecture | Images |
 | :------------------------- | :------------- | :----------- | -----: |
 {% for bundle in version_bundles %}
-| [{{ bundle.bundle_version }}](./{{ bundle.bundle_id }}/README.md) | {{ bundle.bundle_created | default('N/A', true) }} | {{ bundle.architecture }} | {{ bundle.images | length }} |
+| [{{ bundle.bundle_version }}](./{{ bundle.bundle_id }}/README.md) | {{ bundle.bundle_created | default('N/A', true) }} | {{ bundle.architecture }} | {{ bundle.image_count }} |
 {% endfor %}
 {% endif %}
